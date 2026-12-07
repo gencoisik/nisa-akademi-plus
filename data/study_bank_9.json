@@ -1,0 +1,409 @@
+{
+  "version": "1.0",
+  "grade": "9. Sınıf",
+  "model": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "defaultWeeklySchedule": {
+    "Pazartesi": ["Matematik Dersi", "Türk Dili Ve Edebiyatı Dersi", "Fizik Dersi", "İngilizce Dersi (9-12)"],
+    "Salı": ["Matematik Dersi", "Kimya Dersi", "Tarih Dersi", "Biyoloji Dersi"],
+    "Çarşamba": ["Türk Dili Ve Edebiyatı Dersi", "Matematik Dersi", "Coğrafya Dersi", "İngilizce Dersi (9-12)"],
+    "Perşembe": ["Fizik Dersi", "Kimya Dersi", "Türk Dili Ve Edebiyatı Dersi", "Tarih Dersi"],
+    "Cuma": ["Matematik Dersi", "Biyoloji Dersi", "Coğrafya Dersi", "İngilizce Dersi (9-12)"]
+  },
+  "subjectsMeta": {
+    "Matematik Dersi": {
+      "short": "Matematik",
+      "icon": "📐",
+      "color": "#6366f1",
+      "videoQuery": "9. sınıf matematik maarif modeli konu anlatımı",
+      "prepTips": [
+        "Tanım ve sembolleri dersten önce 3 dakika gözden geçir.",
+        "Önceki temadaki işlem kurallarını (üslü, köklü, aralık) hatırla.",
+        "Derste öğretmenin çözdüğü ilk örneğin mantığını adım adım not al."
+      ],
+      "formulas": [
+        "Gerçek Sayı Aralıkları: [a, b] kapalı, (a, b) açık aralık",
+        "Üslü İfadeler: a^m · a^n = a^(m+n) | (a^m)^n = a^(m·n)",
+        "Köklü İfadeler: √(a²) = |a| | √a · √b = √(a·b)",
+        "Doğrusal Fonksiyon: f(x) = ax + b (a: eğim, b: y-kesen)",
+        "Üçgende Eşlik: K.A.K, A.K.A, K.K.K | Benzerlik Oranı: k, Alan Oranı: k²",
+        "Aritmetik Ortalama: x̄ = (Σx) / n | Standart Sapma: verilerin yayılımı"
+      ],
+      "flashcards": [
+        { "q": "Gerçek sayılar kümesi (ℝ) hangi iki büyük kümenin birleşimidir?", "a": "Rasyonel sayılar (ℚ) ile İrrasyonel sayılar (ℚ') kümesinin birleşimidir: ℝ = ℚ ∪ ℚ'." },
+        { "q": "√(x²) ifadesi gerçek sayılarda neye eşittir?", "a": "Mutlak değer x'e eşittir: √(x²) = |x|. (x negatifse -x olarak çıkar!)" },
+        { "q": "f(x) = 3x - 6 doğrusal fonksiyonunun sıfırı (x eksenini kestiği nokta) kaçtır?", "a": "3x - 6 = 0 ⇒ x = 2. Nokta: (2, 0)." },
+        { "q": "Benzer iki üçgenin benzerlik oranı k = 2/3 ise alanlarının oranı kaçtır?", "a": "Alan oranı benzerlik oranının karesidir: k² = (2/3)² = 4/9." },
+        { "q": "Bir algoritmada akış şemasında 'baklava (eşkenar dörtgen)' şekli neyi gösterir?", "a": "Karar / Koşul (Evet–Hayır) adımını gösterir." },
+        { "q": "İstatistiksel araştırma sürecinin 4 temel adımı nedir?", "a": "1) Araştırma sorusu oluşturma, 2) Veri toplama, 3) Veriyi düzenleme ve analiz etme, 4) Sonuçları yorumlama." }
+      ],
+      "examQuestions": [
+        {
+          "id": "mat_1", "type": "mcq", "points": 15, "theme": "1. Tema: Sayılar",
+          "q": "x < 0 olmak üzere √(x²) + |-2x| - x ifadesinin en sade hali aşağıdakilerden hangisidir?",
+          "options": ["0", "-2x", "-4x", "2x"], "answer": 2,
+          "solution": "x < 0 olduğu için √(x²) = |x| = -x olur. -2x pozitif olduğundan |-2x| = -2x olur. Toplam: (-x) + (-2x) - x = -4x."
+        },
+        {
+          "id": "mat_2", "type": "mcq", "points": 15, "theme": "2. Tema: Nicelikler Ve Değişimler",
+          "q": "Bir taksinin açılış ücreti 30 TL ve gidilen her kilometre için ücreti 18 TL'dir. x km yol giden bir kişinin ödeyeceği tutarı gösteren doğrusal fonksiyon hangisidir?",
+          "options": ["f(x) = 30x + 18", "f(x) = 18x + 30", "f(x) = 48x", "f(x) = 18x - 30"], "answer": 1,
+          "solution": "Sabit açılış ücreti 30 TL, değişim hızı (eğim) 18 TL/km olduğundan f(x) = 18x + 30 olur."
+        },
+        {
+          "id": "mat_3", "type": "mcq", "points": 15, "theme": "4. Tema: Eşlik Ve Benzerlik",
+          "q": "Benzer iki üçgenin çevreleri oranı 3/5'tir. Küçük üçgenin alanı 27 cm² ise büyük üçgenin alanı kaç cm²'dir?",
+          "options": ["45", "60", "75", "81"], "answer": 2,
+          "solution": "Çevre oranı benzerlik oranına eşittir (k = 3/5). Alan oranı k² = 9/25 olur. 9/25 = 27/A ⇒ A = 75 cm²."
+        },
+        {
+          "id": "mat_4", "type": "tf", "points": 10, "theme": "1. Tema: Sayılar",
+          "q": "Her tam sayı aynı zamanda bir rasyonel sayıdır, ancak her gerçek sayı rasyonel sayı değildir.",
+          "answer": true,
+          "solution": "Doğru! Tam sayılar paydası 1 olarak yazılabilir (ℤ ⊂ ℚ), fakat √2, π gibi irrasyonel gerçek sayılar rasyonel değildir."
+        },
+        {
+          "id": "mat_5", "type": "open", "points": 25, "theme": "2. Tema: Nicelikler Ve Değişimler",
+          "q": "f(x) = 2x - 8 doğrusal fonksiyonunun grafiğini çizmek için x ve y eksenlerini kestiği noktaları bulunuz ve fonksiyonun artan mı azalan mı olduğunu açıklayınız.",
+          "modelAnswer": "1) y eksenini kestiği nokta: x = 0 ⇒ f(0) = -8 → (0, -8).\n2) x eksenini kestiği nokta: 2x - 8 = 0 ⇒ x = 4 → (4, 0).\n3) Eğim a = 2 > 0 olduğu için fonksiyon tüm gerçek sayılarda ARTANDIR."
+        },
+        {
+          "id": "mat_6", "type": "open", "points": 20, "theme": "6. Tema: İstatistiksel Araştırma Süreci",
+          "q": "Bir sınıftaki 5 öğrencinin matematik notları 60, 70, 80, 90, 100'dür. Bu veri grubunun aritmetik ortalamasını ve ortancasını (medyan) hesaplayınız.",
+          "modelAnswer": "Aritmetik Ortalama = (60+70+80+90+100) / 5 = 400 / 5 = 80.\nVeriler küçükten büyüğe sıralı olduğundan tam ortadaki değer (Medyan) = 80."
+        }
+      ]
+    },
+    "Fizik Dersi": {
+      "short": "Fizik",
+      "icon": "⚡",
+      "color": "#f59e0b",
+      "videoQuery": "9. sınıf fizik maarif modeli konu anlatımı",
+      "prepTips": [
+        "SI birim sistemindeki 7 temel büyüklüğü (KISA MUZ) mutlaka aklında tut.",
+        "Skaler (sadece sayı+birim) ve Vektörel (yönlü) büyüklük farkına dikkat et.",
+        "Grafik sorularında eğim ve grafik altındaki alanın ne verdiğini not al."
+      ],
+      "formulas": [
+        "Temel Büyüklükler (KISA MUZ): Kütle(kg), Işık şiddeti(cd), Sıcaklık(K), Akım(A), Madde miktarı(mol), Uzunluk(m), Zaman(s)",
+        "Ortalama Hız: v = Δx / Δt (Vektörel) | Sürat: s = Yol / Zaman (Skaler)",
+        "İvme: a = Δv / Δt (m/s²)",
+        "Basınç: P = F / A (Katı) | P = h · d · g (Durgun Sıvı)",
+        "Özkütle: d = m / V | Kaldırma Kuvveti: Fk = Vbatan · dsıvı · g"
+      ],
+      "flashcards": [
+        { "q": "SI birim sisteminde 7 temel büyüklüğün şifresi (KISA MUZ) nedir?", "a": "Kütle (kg), Işık şiddeti (cd), Sıcaklık (K), Akım şiddeti (A), Madde miktarı (mol), Uzunluk (m), Zaman (s)." },
+        { "q": "Alınan yol ile yer değiştirme arasındaki temel fark nedir?", "a": "Alınan yol skalerdir (tüm gidilen mesafe); yer değiştirme vektöreldir (başlangıçtan bitişe en kısa yönlü uzaklık)." },
+        { "q": "Hız–Zaman grafiğinin altında kalan alan neyi verir?", "a": "Yer değiştirmeyi (Δx) verir. Grafiğin eğimi ise ivmeyi (a) verir." },
+        { "q": "Durgun sıvı basıncı (P = h·d·g) kabın şekline bağlı mıdır?", "a": "Hayır! Yalnızca sıvının derinliğine (h), özkütlesine (d) ve yer çekimi ivmesine (g) bağlıdır." },
+        { "q": "Isı ve sıcaklık arasındaki fark nedir?", "a": "Sıcaklık bir enerji değildir (termometre ile ölçülür, birimi K/°C); ısı sıcaklık farkından dolayı aktarılan enerjidir (kalorimetre ile ölçülür, birimi Joule/cal)." }
+      ],
+      "examQuestions": [
+        {
+          "id": "fiz_1", "type": "mcq", "points": 15, "theme": "1. Ünite: Fizik Bilimi Ve Kariyer Keşfi",
+          "q": "Aşağıdakilerden hangisi hem TEMEL hem de SKALER bir büyüklüktür?",
+          "options": ["Kuvvet", "Hız", "Sıcaklık", "Basınç"], "answer": 2,
+          "solution": "Sıcaklık (SI birimi Kelvin) 7 temel büyüklükten biridir ve tüm temel büyüklükler skalerdir."
+        },
+        {
+          "id": "fiz_2", "type": "mcq", "points": 15, "theme": "2. Ünite: Kuvvet Ve Hareket",
+          "q": "Doğrusal yolda doğuya 80 m gidip sonra batıya 20 m dönen bir aracın yer değiştirmesinin büyüklüğü kaç metredir?",
+          "options": ["100 m", "60 m", "40 m", "20 m"], "answer": 1,
+          "solution": "Yer değiştirme yönlüdür: +80 m - 20 m = +60 m (doğuya 60 m). Alınan yol 100 m'dir."
+        },
+        {
+          "id": "fiz_3", "type": "mcq", "points": 15, "theme": "3. Ünite: Akışkanlar",
+          "q": "Aynı sıvı içinde 2h derinlikteki K noktası ile h derinlikteki L noktasının sıvı basınçları oranı PK / PL kaçtır?",
+          "options": ["1/2", "1", "2", "4"], "answer": 2,
+          "solution": "P = h·d·g olduğundan PK/PL = (2h·d·g) / (h·d·g) = 2."
+        },
+        {
+          "id": "fiz_4", "type": "tf", "points": 10, "theme": "2. Ünite: Kuvvet Ve Hareket",
+          "q": "Sabit hızla doğrusal yolda hareket eden bir aracın ivmesi sıfırdır.",
+          "answer": true,
+          "solution": "Doğru! İvme birim zamandaki hız değişimidir (a = Δv/Δt). Hız sabitse Δv = 0 olduğundan a = 0 olur."
+        },
+        {
+          "id": "fiz_5", "type": "open", "points": 25, "theme": "2. Ünite: Kuvvet Ve Hareket",
+          "q": "Durgun halden harekete geçip 5 saniyede hızını 20 m/s'ye çıkaran bir aracın ivmesini ve bu sürede aldığı yolu hesaplayınız.",
+          "modelAnswer": "1) İvme: a = Δv / Δt = (20 - 0) / 5 = 4 m/s².\n2) Alınan yol (Hız-Zaman grafiği altındaki üçgen alanı): x = (20 · 5) / 2 = 50 metre."
+        },
+        {
+          "id": "fiz_6", "type": "open", "points": 20, "theme": "4. Ünite: Enerji",
+          "q": "Isı ile sıcaklık arasındaki 3 temel farkı yazınız.",
+          "modelAnswer": "1) Isı aktarılan bir enerjidir, sıcaklık ise ortalama kinetik enerjinin göstergesidir (enerji değildir).\n2) Isı birimi Joule (veya kalori), SI sıcaklık birimi Kelvin'dir.\n3) Sıcaklık termometre ile, ısı kalorimetre kabı ile hesaplanır/ölçülür."
+        }
+      ]
+    },
+    "Kimya Dersi": {
+      "short": "Kimya",
+      "icon": "🧪",
+      "color": "#10b981",
+      "videoQuery": "9. sınıf kimya maarif modeli konu anlatımı",
+      "prepTips": [
+        "İlk 20 elementin sembol ve atom numaralarını hızlıca tekrar et.",
+        "Kimya laboratuvar güvenlik işaretlerini görsel olarak zihninde canlandır.",
+        "Güçlü (iyonik, kovalent, metalik) ve zayıf (hidrojen, Van der Waals) etkileşimleri karşılaştır."
+      ],
+      "formulas": [
+        "Atom Numarası (Z) = Proton Sayısı | Kütle Numarası (A) = Proton + Nötron",
+        "Nötr Atomda: Proton Sayısı = Elektron Sayısı | İyon Yükü = Proton - Elektron",
+        "İyonik Bağ: Metal + Ametal (elektron alışverişi)",
+        "Kovalent Bağ: Ametal + Ametal (elektron ortaklaşması)",
+        "Hidrojen Bağı: H atomunun F, O, N (FON) atomlarına bağlı olduğu moleküller arasında"
+      ],
+      "flashcards": [
+        { "q": "Atom numarası (Z) ve kütle numarası (A) nasıl bulunur?", "a": "Atom numarası = Proton sayısı (p). Kütle numarası = Proton + Nötron sayısı (p + n)." },
+        { "q": "İyonik bağ ile kovalent bağ arasındaki fark nedir?", "a": "İyonik bağ elektron alışverişi (metal–ametal), kovalent bağ elektron ortaklaşması (ametal–ametal) ile oluşur." },
+        { "q": "Hidrojen bağı hangi elementlere (şifre) bağlı hidrojen atomları arasında görülür?", "a": "FON (Flor, Oksijen, Azot) elementlerine doğrudan bağlı H atomları içeren moleküller arasında (örn. H₂O, NH₃, HF)." },
+        { "q": "Periyodik tabloda aynı grupta yukarıdan aşağıya inildikçe atom yarıçapı nasıl değişir?", "a": "Katman (enerji düzeyi) sayısı arttığı için atom yarıçapı ARTAR." },
+        { "q": "Yeşil kimyanın temel amacı nedir?", "a": "Zararlı kimyasal atıkları kaynağında azaltmak, sürdürülebilir ve çevre dostu süreçler tasarlamaktır." }
+      ],
+      "examQuestions": [
+        {
+          "id": "kim_1", "type": "mcq", "points": 15, "theme": "1. Tema: Etkileşim",
+          "q": "Proton sayısı 11, nötron sayısı 12 olan nötr Na atomunun kütle numarası ve elektron sayısı kaçtır?",
+          "options": ["23 ve 11", "23 ve 12", "11 ve 23", "12 ve 11"], "answer": 0,
+          "solution": "Kütle numarası A = p + n = 11 + 12 = 23. Nötr atomda elektron = proton = 11."
+        },
+        {
+          "id": "kim_2", "type": "mcq", "points": 15, "theme": "2. Tema: Çeşitlilik",
+          "q": "Aşağıdaki moleküllerden hangisinin kendi molekülleri arasında HİDROJEN BAĞI bulunur?",
+          "options": ["CH₄", "H₂O", "CO₂", "HCl"], "answer": 1,
+          "solution": "H₂O molekülünde H doğrudan O (FON grubundan) atomuna bağlı olduğundan moleküller arasında hidrojen bağı vardır."
+        },
+        {
+          "id": "kim_3", "type": "mcq", "points": 15, "theme": "1. Tema: Etkileşim",
+          "q": "Elektron dizilimi 2) 8) 7) şeklinde olan X elementi periyodik sistemde hangi periyot ve grupta yer alır?",
+          "options": ["2. periyot 7A", "3. periyot 7A", "3. periyot 8A", "7. periyot 3A"], "answer": 1,
+          "solution": "3 katmanı olduğu için 3. periyot, son katmanda 7 elektron olduğu için 7A grubudur (Klor)."
+        },
+        {
+          "id": "kim_4", "type": "tf", "points": 10, "theme": "2. Tema: Çeşitlilik",
+          "q": "NaCl bileşiği metal (Na) ile ametal (Cl) arasında oluştuğu için iyonik bağlı bir bileşiktir.",
+          "answer": true,
+          "solution": "Doğru! Na elektron verir (+1), Cl elektron alır (-1) ve elektrostatik çekimle iyonik bağ oluşur."
+        },
+        {
+          "id": "kim_5", "type": "open", "points": 25, "theme": "2. Tema: Çeşitlilik",
+          "q": "Güçlü etkileşimler ile zayıf etkileşimler arasındaki farkı açıklayıp her birine ikişer örnek veriniz.",
+          "modelAnswer": "Güçlü etkileşimler atomları bir arada tutar, kimyasal özellikleri belirler (Örn: İyonik bağ, Kovalent bağ, Metalik bağ).\nZayıf etkileşimler molekülleri bir arada tutar, erime/kaynama noktası gibi fiziksel özellikleri belirler (Örn: Hidrojen bağı, Dipol-dipol, London kuvvetleri)."
+        },
+        {
+          "id": "kim_6", "type": "open", "points": 20, "theme": "3. Tema: Sürdürülebilirlik",
+          "q": "Sürdürülebilirlik açısından su tasarrufu ve geri dönüşümün kimyasal/çevresel önemini 3 madde ile açıklayınız.",
+          "modelAnswer": "1) Temiz su kaynaklarının tükenmesini ve kimyasal kirliliği önler.\n2) Plastik/metal geri dönüşümü ham madde ve enerji tüketimini azaltır.\n3) Karbon ayak izini düşürerek ekosistem dengesini korur."
+        }
+      ]
+    },
+    "Biyoloji Dersi": {
+      "short": "Biyoloji",
+      "icon": "🧬",
+      "color": "#ec4899",
+      "videoQuery": "9. sınıf biyoloji maarif modeli konu anlatımı",
+      "prepTips": [
+        "Canlıların ortak özelliklerini ve inorganik/organik bileşikleri tablo gibi zihninde grupla.",
+        "Prokaryot – Ökaryot hücre farklarını ve organel görevlerini görsel şema ile hatırla."
+      ],
+      "formulas": [
+        "İnorganik Bileşikler: Su, Mineraller, Asitler, Bazlar, Tuzlar (Enerji VERMEZ!)",
+        "Organik Bileşikler: Karbonhidrat, Lipit, Protein, Enzim, Vitamin, Nükleik Asit, ATP",
+        "Enerji Kullanım Sırası: Karbonhidrat → Yağ (Lipit) → Protein",
+        "Hücre Zarı: Akıcı Mozaik Zar Modeli (Fosfolipit çift tabaka + proteinler)"
+      ],
+      "flashcards": [
+        { "q": "İnorganik bileşikler canlılarda enerji verici olarak kullanılır mı?", "a": "Hayır! Su, mineraller, asit-baz-tuzlar düzenleyici ve yapıcı-onarıcıdır; enerji VERMEZLER." },
+        { "q": "Prokaryot ve ökaryot hücre arasındaki en temel fark nedir?", "a": "Prokaryotlarda zarla çevrili çekirdek ve zarlı organel YOKTUR (sadece ribozom vardır). Ökaryotlarda zarlı çekirdek ve organeller vardır." },
+        { "q": "Enzimlerin çalışma hızını etkileyen başlıca faktörler nelerdir?", "a": "Sıcaklık, pH, substrat yüzeyi, su miktarı (en az %15), aktivatör ve inhibitörler." },
+        { "q": "Hücrede ATP (enerji) üretiminden sorumlu çift zarlı organel hangisidir?", "a": "Mitokondri (oksijenli solunum ile ATP üretir)." }
+      ],
+      "examQuestions": [
+        {
+          "id": "biy_1", "type": "mcq", "points": 20, "theme": "1. Tema: Yaşam",
+          "q": "Aşağıdaki moleküllerden hangisi canlılarda enerji verici olarak KULLANILMAZ?",
+          "options": ["Glikoz", "Nötral yağ", "Mineral", "Protein"], "answer": 2,
+          "solution": "Mineraller inorganik bileşiklerdir; düzenleyici ve yapıya katılıcıdır, enerji vermez."
+        },
+        {
+          "id": "biy_2", "type": "mcq", "points": 20, "theme": "2. Tema: Organizasyon",
+          "q": "Hem prokaryot hem de ökaryot tüm canlı hücrelerde ortak olarak bulunan organel hangisidir?",
+          "options": ["Mitokondri", "Ribozom", "Golgi aygıtı", "Kloroplast"], "answer": 1,
+          "solution": "Ribozom zarsız bir organeldir ve protein sentezi için tüm canlı hücrelerde ortak bulunur."
+        },
+        {
+          "id": "biy_3", "type": "tf", "points": 15, "theme": "1. Tema: Yaşam",
+          "q": "Enzimler tepkimelerden değişmeden çıkar ve tekrar tekrar kullanılabilirler.",
+          "answer": true,
+          "solution": "Doğru! Enzimler biyolojik katalizörlerdir; tepkime hızını artırır, harcanmazlar."
+        },
+        {
+          "id": "biy_4", "type": "open", "points": 45, "theme": "2. Tema: Organizasyon",
+          "q": "Bitki hücresi ile hayvan hücresi arasındaki 3 temel farkı yazınız.",
+          "modelAnswer": "1) Bitki hücresinde selüloz hücre duvarı (çeperi) vardır, hayvan hücresinde yoktur.\n2) Bitki hücresinde fotosentez yapan kloroplast bulunur, hayvan hücresinde bulunmaz.\n3) Hayvan hücresinde sentrozom (sentriyol) bulunur, gelişmiş bitki hücresinde bulunmaz (kofullar bitkide büyük/az, hayvanda küçük/çoktur)."
+        }
+      ]
+    },
+    "Türk Dili Ve Edebiyatı Dersi": {
+      "short": "Edebiyat",
+      "icon": "📚",
+      "color": "#ef4444",
+      "videoQuery": "9. sınıf türk dili ve edebiyatı maarif modeli konu anlatımı",
+      "prepTips": [
+        "Temadaki metin türlerini (şiir, hikâye, deneme, biyografi) ve söz sanatlarını kısaca gözden geçir.",
+        "Okuduğun her parçada 'tema, ana düşünce, anlatıcı bakış açısı' üçlüsünü yakalamaya çalış."
+      ],
+      "formulas": [
+        "Anlatıcı Bakış Açıları: Kahraman (1. kişi), Gözlemci (kamera), İlahi/Hâkim (her şeyi bilen)",
+        "Şiirde Ahenk Unsurları: Ölçü (hece/aruz/serbest), Redif, Kafiye (uyak), Aliterasyon, Asonans",
+        "Söz Sanatları: Teşbih (benzetme), İstiare (eğretileme), Teşhis (kişileştirme), İntak (konuşturma), Mübalağa"
+      ],
+      "flashcards": [
+        { "q": "Redif ile kafiye (uyak) arasındaki fark nedir?", "a": "Redif dize sonlarında yazılışı, okunuşu ve GÖREVİ/ANLAMI aynı olan ek veya kelimelerdir. Kafiye ise görevleri farklı ses benzerliğidir." },
+        { "q": "İlahi (Hâkim) bakış açısının en belirgin özelliği nedir?", "a": "Anlatıcı kahramanların iç dünyasını, aklından geçenleri, geçmişini ve geleceğini her şeyiyle bilir (3. kişi)." },
+        { "q": "Teşhis (kişileştirme) ile İntak (konuşturma) arasındaki ilişki nedir?", "a": "İnsan dışı varlığa insan özelliği vermeye teşhis, onu konuşturmaya intak denir. Her intakta mutlaka teşhis vardır." },
+        { "q": "Hikâyenin 4 temel yapı unsuru nedir?", "a": "Olay örgüsü, kişiler (şahıs kadrosu), mekân (yer) ve zaman." }
+      ],
+      "examQuestions": [
+        {
+          "id": "tde_1", "type": "mcq", "points": 20, "theme": "1. Tema: Sözün İnceliği",
+          "q": "'Rüzgâr fısıldadı eski masalları, dalgalar sustu dinlemek için.' dizelerinde hangi söz sanatı ağır basmaktadır?",
+          "options": ["Mübalağa", "Teşhis (Kişileştirme)", "Tevriye", "Kinaye"], "answer": 1,
+          "solution": "Rüzgârın fısıldaması ve dalgaların dinlemek için susması insana özgü özelliklerin doğaya aktarılmasıdır (Teşhis)."
+        },
+        {
+          "id": "tde_2", "type": "mcq", "points": 20, "theme": "2. Tema: Anlam Arayışı",
+          "q": "Anlatıcının sadece dışarıdan gördüklerini bir kamera gibi aktardığı, kahramanların zihnini okuyamadığı bakış açısı hangisidir?",
+          "options": ["İlahi bakış açısı", "Kahraman bakış açısı", "Gözlemci bakış açısı", "Çoğulcu bakış açısı"], "answer": 2,
+          "solution": "Gözlemci bakış açısı olayları nesnel bir kamera gibi dışarıdan aktarır."
+        },
+        {
+          "id": "tde_3", "type": "tf", "points": 15, "theme": "3. Tema: Anlamın Yapı Taşları",
+          "q": "Sıfatlar isimlerin önüne gelerek onları renk, durum, biçim veya sayı bakımından niteler ya da belirtir.",
+          "answer": true,
+          "solution": "Doğru! Sıfatlar daima bir adın (ismin) önüne gelerek sıfat tamlaması kurar."
+        },
+        {
+          "id": "tde_4", "type": "open", "points": 45, "theme": "1. Tema: Sözün İnceliği",
+          "q": "Olay hikâyesi (Maupassant tarzı) ile Durum hikâyesi (Çehov tarzı) arasındaki 3 farkı ve Türk edebiyatından birer temsilcisini yazınız.",
+          "modelAnswer": "1) Olay hikâyesinde serim-düğüm-çözüm planı ve merak unsuru ön plandadır; durum hikâyesinde günlük hayattan bir kesit anlatılır.\n2) Olay hikâyesinde çarpıcı bir son vardır; durum hikâyesinde son okuyucunun hayal gücüne bırakılır.\n3) Temsilciler: Olay hikâyesi → Ömer Seyfettin; Durum hikâyesi → Sait Faik Abasıyanık / Memduh Şevket Esendal."
+        }
+      ]
+    },
+    "Tarih Dersi": {
+      "short": "Tarih",
+      "icon": "🏛️",
+      "color": "#d97706",
+      "videoQuery": "9. sınıf tarih maarif modeli konu anlatımı",
+      "prepTips": [
+        "Olayları ezberlemek yerine 'Neden → Sonuç → Kronoloji' zinciriyle oku.",
+        "Birincil kaynak (olay döneminden kalan) ile ikincil kaynak farkını hatırla."
+      ],
+      "formulas": [
+        "Tarih Bilimi: Yer + Zaman + Neden-Sonuç + Belgeye Dayalı (Deney-gözlem yapılamaz!)",
+        "Yazıyı İcat Edenler: Sümerler (MÖ 3200, çivi yazısı → Tarihî Çağlar başlar)",
+        "Tarihe Yardımcı Bilimler: Arkeoloji (kazı), Epigrafi (kitabe), Nümizmatik (para), Paleografya (eski yazı)"
+      ],
+      "flashcards": [
+        { "q": "Tarih öncesi çağlar ile tarihî çağları birbirinden ayıran en önemli gelişme nedir?", "a": "Sümerlerin MÖ 3200 civarında çivi yazısını icat etmesidir." },
+        { "q": "Nümizmatik ve Epigrafi tarih bilimine hangi konuda yardımcı olur?", "a": "Nümizmatik eski paraları, Epigrafi ise kitabe ve anıt üzerindeki yazıtları inceler." },
+        { "q": "İlk Çağ'da parayı icat ederek takas ekonomisini kolaylaştıran Anadolu medeniyeti hangisidir?", "a": "Lidyalılar (Başkent: Sardes, Kral Yolu)." }
+      ],
+      "examQuestions": [
+        {
+          "id": "tar_1", "type": "mcq", "points": 25, "theme": "1. Ünite : Geçmişin İnşa Sürecinde Tarih",
+          "q": "Tarih araştırmalarında olayın yaşandığı döneme ait ferman, sikke veya kitabe gibi belgelere ne ad verilir?",
+          "options": ["İkincil kaynak", "Birincil (Ana) kaynak", "Sözlü gelenek", "Rivayet"], "answer": 1,
+          "solution": "Olayın geçtiği dönemden doğrudan günümüze ulaşan belgeler Birincil (Ana) kaynaktır."
+        },
+        {
+          "id": "tar_2", "type": "mcq", "points": 25, "theme": "2. Ünite : Eski Çağ Medeniyetleri",
+          "q": "Kadeş Antlaşması (tarihte bilinen ilk yazılı antlaşma) hangi iki devlet arasında imzalanmıştır?",
+          "options": ["Sümerler – Babiller", "Hititler – Mısırlılar", "Lidyalılar – Persler", "Urartular – Asurlar"], "answer": 1,
+          "solution": "MÖ 1280'de Anadolu'daki Hititler ile Mısırlılar arasında imzalanmıştır."
+        },
+        {
+          "id": "tar_3", "type": "open", "points": 50, "theme": "1. Ünite : Geçmişin İnşa Sürecinde Tarih",
+          "q": "Tarih biliminin doğa bilimlerinden (fizik, kimya) ayrılan en önemli 2 özelliğini açıklayınız.",
+          "modelAnswer": "1) Tarihî olaylar tekrarlanamayacağı için deney ve gözlem metodu uygulanamaz; belge ve kaynaklara dayanır.\n2) Kesin ve değişmez yasaları yoktur; yeni belgeler bulundukça tarihî bilgiler güncellenebilir."
+        }
+      ]
+    },
+    "Coğrafya Dersi": {
+      "short": "Coğrafya",
+      "icon": "🌍",
+      "color": "#0ea5e9",
+      "videoQuery": "9. sınıf coğrafya maarif modeli konu anlatımı",
+      "prepTips": [
+        "Harita ölçeği, paraleller (90K+90G) ve meridyenler (180D+180B, arası 4 dk) kurallarını gözden geçir.",
+        "Doğal sistemler (Litosfer, Atmosfer, Hidrosfer, Biyosfer) etkileşimini günlük örneklerle eşleştir."
+      ],
+      "formulas": [
+        "Meridyenler Arası Zaman Farkı: 4 dakika | Türkiye (26°–45° Doğu) = 76 dk yerel saat farkı",
+        "Paraleller Arası Mesafe: Her yerde sabit 111 km",
+        "Harita Ölçeği: Gerçek Uzunluk = Harita Uzunluğu × Ölçek Paydası",
+        "CBS (Coğrafi Bilgi Sistemleri): Mekânsal veriyi toplama, analiz etme ve haritalama"
+      ],
+      "flashcards": [
+        { "q": "Ardışık iki meridyen arasındaki yerel saat farkı kaç dakikadır?", "a": "Dünyanın her yerinde sabit 4 dakikadır (360° / 24 saat)." },
+        { "q": "Doğal ortamı oluşturan 4 temel küre (sistem) nedir?", "a": "Litosfer (taş küre), Atmosfer (hava küre), Hidrosfer (su küre) ve Biyosfer (canlılar küresi)." },
+        { "q": "Büyük ölçekli haritalar ile küçük ölçekli haritalar arasındaki fark nedir?", "a": "Büyük ölçekli haritalarda payda küçüktür (örn. 1/25.000), ayrıntı fazladır, dar alanı gösterir ve bozulma azdır." }
+      ],
+      "examQuestions": [
+        {
+          "id": "cog_1", "type": "mcq", "points": 25, "theme": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+          "q": "30° Doğu boylamında yerel saat 12:00 iken, 45° Doğu boylamında yerel saat kaçtır?",
+          "options": ["11:00", "12:15", "13:00", "14:00"], "answer": 2,
+          "solution": "Boylam farkı = 45 - 30 = 15°. Saat farkı = 15 × 4 = 60 dk = 1 saat. Doğu daha ileri olduğundan 12:00 + 1:00 = 13:00."
+        },
+        {
+          "id": "cog_2", "type": "mcq", "points": 25, "theme": "1. Ünite: Coğrafyanın Doğası",
+          "q": "Coğrafyayı diğer bilimlerden ayıran en temel ilke aşağıdakilerden hangisidir?",
+          "options": ["Deney ilkesi", "Dağılış ilkesi", "Sınıflandırma ilkesi", "Gözlem ilkesi"], "answer": 1,
+          "solution": "Dağılış ilkesi (nerede sorusu) coğrafyaya özgü en temel ilkedir."
+        },
+        {
+          "id": "cog_3", "type": "open", "points": 50, "theme": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+          "q": "1/500.000 ölçekli bir haritada 6 cm olarak ölçülen iki şehir arası gerçek kuş uçuşu uzaklık kaç km'dir?",
+          "modelAnswer": "Ölçek 1/500.000 ⇒ 1 cm = 5 km demektir (5 sıfır silinir).\nGerçek uzaklık = 6 cm × 5 km/cm = 30 km."
+        }
+      ]
+    },
+    "İngilizce Dersi (9-12)": {
+      "short": "İngilizce",
+      "icon": "🇬🇧",
+      "color": "#8b5cf6",
+      "videoQuery": "9. sınıf ingilizce maarif modeli konu anlatımı",
+      "prepTips": [
+        "Temadaki 10 temel kelimeyi sesli okuyarak derse gir.",
+        "Simple Present, Present Continuous ve Simple Past zaman zarflarına dikkat et."
+      ],
+      "formulas": [
+        "Simple Present: Habits & facts (always, usually, every day) → He/She/It + V-s",
+        "Present Continuous: Happening now (now, at the moment) → am/is/are + V-ing",
+        "Simple Past: Completed past actions (yesterday, last week) → V2 / didn't + V1"
+      ],
+      "flashcards": [
+        { "q": "'Simple Present' ile 'Present Continuous' ne zaman kullanılır?", "a": "Simple Present: alışkanlıklar ve genel doğrular (I study every day). Present Continuous: tam şu an olan eylemler (I am studying now)." },
+        { "q": "'Personality' ve 'Physical Appearance' soruları nasıl sorulur?", "a": "Kişilik: 'What is she like?' | Dış görünüş: 'What does she look like?'" }
+      ],
+      "examQuestions": [
+        {
+          "id": "eng_1", "type": "mcq", "points": 25, "theme": "Theme 1: School Life",
+          "q": "She usually ______ to school by bus, but today she ______ to school.",
+          "options": ["go / walks", "goes / is walking", "is going / walks", "went / walking"], "answer": 1,
+          "solution": "'usually' alışkanlık bildirir (goes), 'today' geçici şu anki durumu bildirir (is walking)."
+        },
+        {
+          "id": "eng_2", "type": "mcq", "points": 25, "theme": "Theme 3: Personal Life",
+          "q": "'What does your sister look like?' sorusuna en uygun cevap hangisidir?",
+          "options": ["She is very helpful and kind.", "She likes reading books.", "She is tall with long brown hair.", "She is 15 years old."], "answer": 2,
+          "solution": "'What does ... look like?' dış görünüşü (physical appearance) sorar."
+        },
+        {
+          "id": "eng_3", "type": "open", "points": 50, "theme": "Theme 1: School Life",
+          "q": "Kendi okul gününü ve sevdiğin dersleri anlatan 4 İngilizce cümle yazınız (Simple Present kullanarak).",
+          "modelAnswer": "Örnek: I wake up at 7:00 every weekday. My school starts at 8:30. I love Mathematics and English because they are fun. After school, I review my lessons and do my homework."
+        }
+      ]
+    }
+  }
+}

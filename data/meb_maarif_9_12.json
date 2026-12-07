@@ -1,0 +1,3365 @@
+{
+  "source": "https://tymm.meb.gov.tr",
+  "kademe": "Ortaöğretim (kademe=3)",
+  "grades": {
+    "9. Sınıf": {
+      "sinifId": 11,
+      "syncedAt": "2026-12-07T10:51:15.313945",
+      "dersler": [
+        {
+          "dersId": 30,
+          "dersAdi": "Beden Eğitimi ve Spor Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 601,
+              "title": "1. Tema: Zindelik Ve Fiziksel Aktivite",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/601"
+            },
+            {
+              "id": 602,
+              "title": "2. Tema: Spor Eğitimi",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/602"
+            },
+            {
+              "id": 603,
+              "title": "3. Tema: Spor Kültürü",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/603"
+            }
+          ]
+        },
+        {
+          "dersId": 21,
+          "dersAdi": "Biyoloji Dersi",
+          "unitCount": 2,
+          "uniteler": [
+            {
+              "id": 2,
+              "title": "1. Tema: Yaşam",
+              "url": "biyoloji-dersi",
+              "duzeyId": null,
+              "summary": "Bu temanın içeriğini bilim, bilimin doğası, bilimsel araştırma süreçleri, canlıların ortak özellikleri ile inorganik ve organik moleküller oluşturmaktadır. Tema kapsamında öğrencilerin biyolojideki gelişmelerin insan hayatına katkılarını sorgulamaları, bilimin doğasını yorumlamaları, bilimsel araştırmaların bilim etiğine uygunluğu hakkında ve organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplamaları, canlı",
+              "outcomes": [
+                "BİY.9.1.1. Biyolojideki dönüm noktalarının insan hayatına katkılarını sorgulayabilme",
+                "BİY.9.1.2. Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+                "BİY.9.1.3. Bilimsel araştırmaların bilim etiğine uygunluğu ile ilgili bilgi toplayabilme",
+                "BİY.9.1.4. Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+                "BİY.9.1.5. İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+                "BİY.9.1.6. Organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplayabilme",
+                "BİY.9.1.7. Besinlerin yapısında karbohidrat, lipit ve protein varlığının belirlenmesiyle ilgili deney yapabilme",
+                "BİY.9.1.8. pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney yapabilme"
+              ],
+              "concepts": [
+                "bilimsel yöntem",
+                "bilim etiği",
+                "prokaryot",
+                "ökaryot",
+                "beslenme çeşitleri",
+                "adezyon",
+                "kohezyon",
+                "çözücülük",
+                "polimerizasyon",
+                "dehidrasyon",
+                "hidroliz",
+                "denatürasyon"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/biyoloji-dersi/unite/2"
+            },
+            {
+              "id": 3,
+              "title": "2. Tema: Organizasyon",
+              "url": "biyoloji-dersi",
+              "duzeyId": null,
+              "summary": "Bu temanın içeriğini hücre ve hücresel organizasyon ile canlıların sınıflandırılması ve",
+              "outcomes": [
+                "BİY.9.2.1. Hücre alt birimlerini ve bu birimlerin işlevleri arasındaki ilişkileri çözümleyebilme",
+                "BİY.9.2.2. Hücre zarından madde geçişlerini sınıflandırabilme",
+                "BİY.9.2.3. Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapabilme",
+                "BİY.9.2.4. Canlıları sınıflandırabilme",
+                "BİY.9.2.5. Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili çıkarım yapabilme a) Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili bilgilerinden hareketle varsayımda bulunur.",
+                "BİY.9.2.6. Biyoçeşitliliği oluşturan unsurlarla ilgili bilimsel çıkarım yapabilme"
+              ],
+              "concepts": [
+                "endositoz",
+                "ekzositoz",
+                "aktif taşıma",
+                "pasif taşıma",
+                "organeller",
+                "sitoplazmik yapılar",
+                "sınıflandırma kategorileri",
+                "ikili adlandırma",
+                "domain",
+                "tür",
+                "arke",
+                "bakteri"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/biyoloji-dersi/unite/3"
+            }
+          ]
+        },
+        {
+          "dersId": 22,
+          "dersAdi": "Coğrafya Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 28,
+              "title": "1. Ünite: Coğrafyanın Doğası",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede anlamı, tanımı, konusu ve yaklaşımı bakımından coğrafya biliminin çözümlenebilmesi; örnek olay ve olgular üzerinden bu bilimin hayatın farklı alanlarında kullanımının anlaşılabilmesi, tarihsel gelişimi ve bu gelişime önemli katkılarda bulunan bilim insanları",
+              "outcomes": [
+                "COĞ.9.1.1. Coğrafya biliminin konusu ve bölümlerini çözümleyebilme",
+                "COĞ.9.1.2. Örnek olay, olgu veya konu üzerinden mekânsal düşünme ile coğrafya öğrenmenin önemini çözümleyebilme",
+                "COĞ.9.1.3. Coğrafya biliminin gelişimi hakkında bilgi toplayabilme"
+              ],
+              "concepts": [
+                "beşerî coğrafya",
+                "beşerî ortam",
+                "buz küre (kriyosfer)",
+                "coğrafya",
+                "coğrafi bakış",
+                "doğal ortam",
+                "fiziki coğrafya",
+                "hava küre (atmosfer)",
+                "su küre (hidrosfer)",
+                "taş küre (litosfer)",
+                "yaşam küre (biyosfer)"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/28"
+            },
+            {
+              "id": 31,
+              "title": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede harita bileşenlerinden yararlanılarak çeşitli uygulamaların yapılabilmesi, coğrafi koordinat sistemi hakkında bilgi edinilebilmesi, Türkiye’nin coğrafi konum özelliklerinin açıklanabilmesi ve mekânsal bilgi teknolojilerine ait bileşenlerin çözümlenebilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.9.2.1. Harita uygulamaları yapabilme",
+                "COĞ.9.2.2. Türkiye’nin konum özelliklerini algılayabilme",
+                "COĞ.9.2.3. Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme"
+              ],
+              "concepts": [
+                "coğrafi bilgi sistemleri (CBS)",
+                "göreceli konum",
+                "harita",
+                "izohips",
+                "jeopolitik",
+                "koordinat sistemi",
+                "mekân",
+                "mekânsal bilgi teknolojileri",
+                "mekânsal veri",
+                "mutlak konum",
+                "ölçek",
+                "projeksiyon"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/31"
+            },
+            {
+              "id": 34,
+              "title": "3. Ünite: Doğal Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede hava olaylarının günlük hayata etkisinin gözleme dayalı tahmin edilebilmesi, iklim sisteminin bileşen ve değişkenlerinin çözümlenebilmesi, iklim türlerine yönelik tablo, grafik, şekil ve/veya diyagram hazırlanabilmesi; iklim sistemindeki değişim ve sürekliliğin",
+              "outcomes": [
+                "COĞ.9.3.1. Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme",
+                "COĞ.9.3.2. İklim sisteminin bileşen ve değişkenlerini çözümleyebilme",
+                "COĞ.9.3.3. Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+                "COĞ.9.3.4. İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme"
+              ],
+              "concepts": [
+                "aşırı hava olayları",
+                "atmosfer",
+                "basınç",
+                "biyoçeşitlilik",
+                "biyosfer",
+                "denizellik",
+                "dönme ve dolanma hareketi",
+                "ekosistem",
+                "eksen eğikliği",
+                "geoit",
+                "güneşlenme süresi",
+                "halk takvimi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/34"
+            },
+            {
+              "id": 37,
+              "title": "4. Ünite: Beşerî Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede nüfusun tarihsel değişimi, demografik dönüşüm süreci ve nüfus piramitlerinin tablo ve grafikler üzerinden yorumlanabilmesi; nüfus dağılışı ve bu dağılışı etkileyen faktörler hakkında haritalardan çıkarım yapılabilmesi; nüfusla ilgili fırsat, sorun ve politikaların coğrafi sorgulama yoluyla anlaşılır hâle getirilebilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.9.4.1. Nüfusun zaman içerisindeki değişimini tablo ve grafikler aracılığı ile yorumlayabilme",
+                "COĞ.9.4.2. Dünya ve Türkiye’deki nüfusun dağılışı ve hareketlerini etkileyen faktörler hakkında haritalar üzerinden çıkarımda bulunabilme",
+                "COĞ.9.4.3. Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme",
+                "COĞ.9.4.4. Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme"
+              ],
+              "concepts": [
+                "bağımlı nüfus",
+                "demografik dönüşüm",
+                "doğum oranı",
+                "genç nüfus",
+                "göç",
+                "nüfus artış hızı",
+                "nüfus piramidi",
+                "nüfus politikası",
+                "nüfus yoğunluğu",
+                "ortanca yaş",
+                "ölüm oranı",
+                "yaşlı nüfus"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/37"
+            },
+            {
+              "id": 40,
+              "title": "5. Ünite: Ekonomik Faaliyetler Ve Etkileri",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede doğal ve beşerî çevre faktörlerinin ekonomik faaliyetlere etkilerinin sorgulanabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.9.5.1. Doğal ve beşerî faktörlerin ekonomik faaliyetlere etkilerini sorgulayabilme"
+              ],
+              "concepts": [
+                "bitki örtüsü",
+                "coğrafi konum",
+                "dağıtım",
+                "gelir düzeyi",
+                "ham madde",
+                "iklim",
+                "iş gücü",
+                "nüfus",
+                "sermaye",
+                "su kaynakları",
+                "teknoloji",
+                "topoğrafik faktörler"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/40"
+            },
+            {
+              "id": 42,
+              "title": "6. Ünite: Afetler Ve Sürdürülebilir Çevre",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede tehlike, risk ve afet kavramlarının çözümlenebilmesi; afetlerin sınıflandırılabilmesi ve bütüncül afet yönetimi uygulamalarının şekil ve diyagramlar aracılığıyla yorumlanabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.9.6.1. Tehlike, risk ve afet kavramlarını çözümleyebilme",
+                "COĞ.9.6.2. Afetleri sınıflandırabilme",
+                "COĞ.9.6.3. Bütüncül afet yönetimi uygulamalarını tablo, grafik, şekil ve/veya diyagramlar aracılığıyla yorumlayabilme"
+              ],
+              "concepts": [
+                "afet",
+                "bütüncül afet yönetimi",
+                "ekstrem doğa olayı",
+                "erken uyarı sistemi",
+                "maruziyet",
+                "risk",
+                "tehlike",
+                "Yeşil Vatan"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/42"
+            },
+            {
+              "id": 47,
+              "title": "7. Ünite: Bölgeler, Ülkeler Ve Küresel Bağlantılar",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede bölge belirleme kriterleri, Türkiye ve dünyadan örnek bölge türleri, bölge sınırlarının belirlenebilmesi ve değişebilirliği ile bölge sınırlarındaki geçişlere ilişkin çıkarım yapılabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.9.7.1. Bölgelerin belirlenmesinde kullanılan kriterlere göre bölge hakkında çıkarım yapabilme"
+              ],
+              "concepts": [
+                "bölge",
+                "işlevsel bölge",
+                "şekilsel bölge"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/47"
+            }
+          ]
+        },
+        {
+          "dersId": 19,
+          "dersAdi": "Fizik Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 43,
+              "title": "1. Ünite: Fizik Bilimi Ve Kariyer Keşfi",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin temel bir bilim olan fizik bilimini tanımlamaları, fizik biliminin çalışma alanlarını ve diğer disiplinlerle ilişkisini dikkate alarak fizik biliminin alt dallarını sınıflandırmaları, bilim ve teknoloji alanında çalışma yapan kurum ve kuruluşlardaki fizik bilimiyle ilişkili çalışmaları ve meslekleri fark etmeleri, fizik bilimi alanındaki bilim insanlarının çalışmalarını incelemeleri, fizik al",
+              "outcomes": [
+                "FİZ.9.1.1. Fizik biliminin tanımına yönelik tümevarımsal akıl yürütebilme",
+                "FİZ.9.1.2. Fizik biliminin alt dallarını sınıflandırabilme",
+                "FİZ.9.1.3. Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme",
+                "FİZ.9.1.4. Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme"
+              ],
+              "concepts": [
+                "fizik bilimi",
+                "bilimsel araştırma merkezi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/43"
+            },
+            {
+              "id": 57,
+              "title": "2. Ünite: Kuvvet Ve Hareket",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin nicelikleri sınıflandırmaları, vektörlerde toplama işlemini farklı",
+              "outcomes": [
+                "FİZ.9.2.1. Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme",
+                "FİZ.9.2.2. Skaler ve vektörel nicelikleri karşılaştırabilme",
+                "FİZ.9.2.3. Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+                "FİZ.9.2.4. Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+                "FİZ.9.2.5. Doğadaki temel kuvvetleri karşılaştırabilme",
+                "FİZ.9.2.6. Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+                "FİZ.9.2.7. Hareket türlerini sınıflandırabilme"
+              ],
+              "concepts": [
+                "temel nicelik",
+                "türetilmiş nicelik",
+                "skaler nicelik",
+                "vektörel nicelik",
+                "bileşke vektör",
+                "kuvvet",
+                "referans noktası",
+                "konum",
+                "alınan yol",
+                "yer değiştirme",
+                "sürat",
+                "anlık sürat"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/57"
+            },
+            {
+              "id": 65,
+              "title": "3. Ünite: Akışkanlar",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin basınç kavramına ve akışkanların basıncına yönelik çıkarımlarda bulunmaları, sıvılarda basıncın günlük hayattaki örneklerine ilişkin sorgulama yapmaları, açık hava basıncına ilişkin çıkarım yapmaları, sıvılarda kaldırma kuvveti ile ilgili deney yaparak kaldırma kuvvetinin nedenlerine yönelik çıkarımda bulunmaları, Bernoulli İlkesi'ne yönelik genelleme yapabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "FİZ.9.3.1. Basınca yönelik bilimsel çıkarımlarda bulunabilme",
+                "FİZ.9.3.2. Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme",
+                "FİZ.9.3.3. Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme",
+                "FİZ.9.3.4. Açık hava basıncına ilişkin çıkarım yapabilme",
+                "FİZ.9.3.5. Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik deney yapabilme",
+                "FİZ.9.3.6. Kaldırma kuvveti ile sıvılardaki basınca neden olan kuvvet arasındaki ilişkiye yönelik çıkarım yapabilme",
+                "FİZ.9.3.7. Akışkanın geçtiği borunun kesit alanı ile akışkanın sürati ve boru çeperlerine yaptığı basınç arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme"
+              ],
+              "concepts": [
+                "basınç",
+                "kaldırma kuvveti"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/65"
+            },
+            {
+              "id": 82,
+              "title": "4. Ünite: Enerji",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin iç enerjinin ısı ve sıcaklık kavramları ile ilişkisine yönelik çıkarım yapması, alınan veya verilen ısının hesaplanması için gerekli matematiksel modellere ulaşması, ısıl denge durumu hakkında bilimsel gözlem yapması, ısı aktarım yollarını sınıflaması ve katı maddelerde ısı iletim hızını etkileyen etmenleri açıklaması amaçlanmaktadır.",
+              "outcomes": [
+                "FİZ.9.4.1. İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme",
+                "FİZ.9.4.2. Isı, öz ısı, ısı sığası ve sıcaklık farkı arasındaki matematiksel modele ilişkin tümevarımsal akıl yürütebilme",
+                "FİZ.9.4.3. Hâl değiştirme sıcaklığında bulunan saf bir maddenin hâl değiştirmesi için alınan veya verilen ısı miktarının bağlı olduğu değişkenler hakkında bilimsel çıkarım yapabilme",
+                "FİZ.9.4.4. Isıl denge durumu hakkında bilimsel gözlem yapabilme",
+                "FİZ.9.4.5. Isı aktarım yollarını sınıflayabilme",
+                "FİZ.9.4.6. Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme"
+              ],
+              "concepts": [
+                "ısı",
+                "sıcaklık",
+                "iç enerji",
+                "öz ısı",
+                "ısı sığası",
+                "hâl değişimi",
+                "ısıl denge",
+                "ısı aktarımı"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/82"
+            }
+          ]
+        },
+        {
+          "dersId": 28,
+          "dersAdi": "Görsel Sanatlar Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 567,
+              "title": "1. Tema : Sanata Bakış",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/567"
+            },
+            {
+              "id": 568,
+              "title": "2. Tema : Çizgiden Boyuta",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/568"
+            },
+            {
+              "id": 569,
+              "title": "3. Tema: Zamanın İzinde Sanat",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/569"
+            },
+            {
+              "id": 570,
+              "title": "4. Tema: Sanat Ve Teknoloji Evreni",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/570"
+            }
+          ]
+        },
+        {
+          "dersId": 39,
+          "dersAdi": "İngilizce Dersi (9-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 533,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 1: School Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/533"
+            },
+            {
+              "id": 534,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 2: Classroom Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/534"
+            },
+            {
+              "id": 535,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 3: Personal Lıfe: Physıcal Appearance & Personalıty",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/535"
+            },
+            {
+              "id": 536,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 4: Famıly Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/536"
+            },
+            {
+              "id": 537,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 5: Lıfe In The House & Neıghbourhood",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/537"
+            },
+            {
+              "id": 538,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 6: Lıfe In The Cıty & Country",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/538"
+            },
+            {
+              "id": 539,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 - Theme 7: Lıfe In The World & Nature",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/539"
+            },
+            {
+              "id": 540,
+              "title": "Regular Upper Secondary-Year 9-Level: B1.1 Theme 8: Lıfe In The Unıverse & Future",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/540"
+            }
+          ]
+        },
+        {
+          "dersId": 27,
+          "dersAdi": "İngilizce Dersi (Hazırlık-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 501,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/501"
+            },
+            {
+              "id": 502,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/502"
+            },
+            {
+              "id": 503,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/503"
+            },
+            {
+              "id": 504,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/504"
+            },
+            {
+              "id": 505,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/505"
+            },
+            {
+              "id": 506,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/506"
+            },
+            {
+              "id": 507,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/507"
+            },
+            {
+              "id": 508,
+              "title": "Upper Secondary-Year 9 (After Prep)-Level: B2.1 - Theme 8: Lıfe In The Unıverse & The Future",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/508"
+            }
+          ]
+        },
+        {
+          "dersId": 20,
+          "dersAdi": "Kimya Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 92,
+              "title": "1. Tema: Etkileşim",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema, Kimya Hayattır ve Atomdan Periyodik Tabloya olmak üzere iki bölümden oluşmaktadır.",
+              "outcomes": [
+                "KİM.9.1.1. Kimya biliminin günlük hayata katkısına ilişkin bilimsel çıkarım yapabilme",
+                "KİM.9.1.2. Farklı ortamlarda kimyasal maddelerin kullanımından kaynaklanan problemleri çözebilme",
+                "KİM.9.1.3. Atom teorilerindeki varsayımları kullanarak bilimsel bilginin değişebilirliliğine ilişkin bilimsel çıkarım yapabilme",
+                "KİM.9.1.4. Atom orbitallerinin bağıl enerjilerine ilişkin bilimsel veriye dayalı tahminde bulunabilme",
+                "KİM.9.1.5. Elektronların atom orbitallerine yerleşimine ilişkin tümevarımsal akıl yürütebilme",
+                "KİM.9.1.6. Elementlerin periyodik tablodaki yerlerine ilişkin tümevarımsal akıl yürütebilme",
+                "KİM.9.1.7. İyon oluşumuna ilişkin tümevarımsal akıl yürütebilme",
+                "KİM.9.1.8. Elementlerin periyodik özelliklerinin periyodik tablodaki değişimini çözümleyebilme"
+              ],
+              "concepts": [
+                "atom yarıçapı",
+                "absorbsiyon",
+                "Aufbau ilkesi",
+                "elektronegatiflik",
+                "emisyon",
+                "Hund kuralı",
+                "iyonlaşma enerjisi",
+                "izoelektronik",
+                "kimya bilimi",
+                "kimyasal madde",
+                "küresel simetri",
+                "orbital"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/92"
+            },
+            {
+              "id": 121,
+              "title": "2. Tema: Çeşitlilik",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema Etkileşimler ve Etkileşimden Maddeye olmak üzere iki bölümden oluşmaktadır. Bu temada öğrencilerin metalik bağın oluşumuna yönelik akıl yürütmeleri, iyonik ve kovalent bağ oluşum sürecine ilişkin gözleme dayalı tahminde bulunmaları, moleküllerin Lewis nokta yapısına ilişkin çıkarım yapmaları, molekülleri polar ya da apolar olarak sınıflandırmaları, bileşiklerin adlandırma kurallarına ilişkin akıl yürütmeleri,",
+              "outcomes": [
+                "KİM.9.2.1. Metalik bağın oluşumuna yönelik tümevarımsal akıl yürütebilme",
+                "KİM.9.2.2. İyonik bağın oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+                "KİM.9.2.3. Kovalent bağ oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+                "KİM.9.2.4. Moleküllerin Lewis nokta yapısına ilişkin çıkarımda bulunabilme",
+                "KİM.9.2.5. Molekülleri polar ya da apolar olarak sınıflandırabilme",
+                "KİM.9.2.6. Bileşikleri adlandırma kurallarına ilişkin tümdengelimsel akıl yürütebilme",
+                "KİM.9.2.7. Moleküller arası etkileşimleri sınıflandırabilme",
+                "KİM.9.2.8. Etkileşimlerin katıların özellikleri üzerindeki etkilerine ilişkin bilimsel çıkarım yapabilme",
+                "KİM.9.2.9. Sıvıların buhar basıncını etkileyen faktörlere ilişkin hipotez oluşturabilme",
+                "KİM.9.2.10. Sıvıların kaynama sıcaklığını etkileyen faktörleri belirlemeye yönelik kanıt kullanabilme",
+                "KİM.9.2.11. Sıvıların viskozitesini etkileyen faktörlere ilişkin bilimsel gözlem yapabilme",
+                "KİM.9.2.12. Adezyon ve kohezyon kuvvetlerinin sıvıların özelliklerine etkilerine ilişkin bilimsel çıkarım yapabilme",
+                "KİM.9.2.13. Sıvıların yüzey gerilimini etkileyen faktörlere ilişkin bilimsel sorgulama yapabilme"
+              ],
+              "concepts": [
+                "adezyon kuvveti",
+                "akışkanlık",
+                "amorf katı",
+                "apolar kovalent",
+                "apolar molekül",
+                "buhar basıncı",
+                "dipol",
+                "dipol-dipol etkileşimi",
+                "dipol moment",
+                "hidrojen bağı",
+                "indüklenmiş dipol",
+                "iyonik bağ"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/121"
+            },
+            {
+              "id": 137,
+              "title": "3. Tema: Sürdürülebilirlik",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema, Nanoparçacıklar ve Ekolojik Sürdürülebilirlik bölümünden oluşmaktadır. Bu temada öğrencilerin sürdürülebilir kalkınmanın 12. hedefi ve yeşil kimyanın atık önleme ilkesi ile yenilenebilir ham maddelerin kullanımı ilkesi temelinde deney yaparak çeşitli evsel atıklardan metal nanoparçacık elde etmeleri; sürdürülebilir kalkınmanın 14 ve 15. hedefleri ile yeşil kimyanın kirlilik önleme için gerçek zamanlı analiz ",
+              "outcomes": [
+                "KİM.9.3.1. Evsel atıklardan metal nanoparçacık elde etmek üzere deney yapabilme",
+                "KİM.9.3.2. Metal, alaşım ve metal nanoparçacıkların ekosistemdeki etkilerine ilişkin problem çözebilme"
+              ],
+              "concepts": [
+                "ağır metal",
+                "atık önleme",
+                "ekolojik ayak izi",
+                "kimyasal ayak izi",
+                "metal nanoparçacık"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/137"
+            }
+          ]
+        },
+        {
+          "dersId": 18,
+          "dersAdi": "Matematik Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 21,
+              "title": "1. Tema: Sayılar",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin gerçek sayıların üslü ve köklü gösterimleriyle yapılan işlemlerde muhakeme sürecini kullanabilmeleri; gerçek sayı aralıklarının gösteriminde ve aralıklarla ilgili işlemlerde küme sembol ve işlemlerinden yararlanabilme becerilerini geliştirebilmeleri amaçlanmaktadır. Ayrıca sayı kümelerini özellikleri bakımından karşılaştırarak gerçek sayıları anlamlandırabilmeleri ve analojik akıl yürüterek ger",
+              "outcomes": [
+                "MAT.9.1.1. Gerçek sayıların üslü ve köklü gösterimleriyle yapılan işlemlere dair muhakeme yapabilme",
+                "MAT.9.1.2. Gerçek sayı aralıklarının gösteriminde ve aralıklarla ilgili işlemlerde küme sembol ve işlemlerinden yararlanabilme",
+                "MAT.9.1.3. Farklı sayı kümelerinin özellikleri hakkında muhakeme yapabilme",
+                "MAT.9.1.4. Gerçek sayıların işlem özelliklerini cebirsel olarak ifade etmede analojik akıl yürütebilme"
+              ],
+              "concepts": [
+                "alt küme",
+                "ancak ve ancak",
+                "aralık",
+                "bazı",
+                "bilimsel gösterim",
+                "birleşim işlemi",
+                "boş küme",
+                "eşitsizlik",
+                "eşlenik",
+                "evrensel küme",
+                "fark işlemi",
+                "her"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/21"
+            },
+            {
+              "id": 23,
+              "title": "2. Tema: Nicelikler Ve Değişimler",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin gerçek sayılarda f(x) = x şeklinde tanımlı doğrusal referans fonksiyondan hareketle doğrusal fonksiyonların nitel özellikleri hakkında muhakeme yapabilmeleri, mutlak değer fonksiyonlarını inceleyebilmek için doğrusal fonksiyonlara bağlı analojik akıl yürütebilmeleri ve doğrusal fonksiyonlarla ifade edilebilen denklem ve eşitsizlikleri içeren problemleri çözebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.2.1. Gerçek sayılarda f(x) = x şeklinde tanımlı doğrusal referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen g(x) = a ∙ f(x ± r) ± k, (a, r, k ∈ ℝ, a ≠ 0) doğrusal fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilm",
+                "MAT.9.2.2. Gerçek sayılarda m(x) = ± |ax ± b| ± c (a, b, c ∈ℝ, a ≠ 0) şeklinde tanımlı mutlak değer fonksiyonlarının nitel özelliklerini incelemek için doğrusal fonksiyonlara bağlı analojik akıl yürütebilme",
+                "MAT.9.2.3. Doğrusal fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problem çözebilme"
+              ],
+              "concepts": [
+                "artanlık-azalanlık",
+                "bağımlı-bağımsız değişken",
+                "bire birlik",
+                "doğrusal denklem ve eşitsizlik",
+                "doğrusal fonksiyon",
+                "doğrusal ilişki",
+                "eğim",
+                "fonksiyonların parçalı gösterimi",
+                "fonksiyonun işareti",
+                "fonksiyonun sıfırı",
+                "katsayı",
+                "kök"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/23"
+            },
+            {
+              "id": 25,
+              "title": "3. Tema: Geometrik Şekiller",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin üçgende açılar ve kenarlarla ilgili özelliklere, üçgenin açıları ve kenarları arasındaki ilişkilere yönelik doğrulamalar ve ispatlar yapabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.3.1. Üçgende açı ve kenarla ilgili özellikleri, üçgenin açıları ve kenarları arasındaki ilişkileri doğrulayabilme veya ispatlayabilme"
+              ],
+              "concepts": [
+                "açı",
+                "dış açı",
+                "iç açı",
+                "kenar",
+                "üçgen",
+                "üçgen eşitsizliği"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/25"
+            },
+            {
+              "id": 83,
+              "title": "4. Tema: Eşlik Ve Benzerlik",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin geometrik dönüşümlere (yansıma, öteleme, dönme), üçgende eşlik ve benzerliğe ilişkin çıkarımlar yapabilmeleri; Tales, Öklid ve Pisagor teoremlerini ispatlayarak bu teoremlerle üçgende eşlik ve benzerliğin kullanılmasını gerektiren problemleri çözebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.4.1. Geometrik dönüşümlerle ilgili çıkarım yapabilme",
+                "MAT.9.4.2. İki üçgenin eş veya benzer olması için gerekli olan asgari koşullarla ilgili çıkarım yapabilme",
+                "MAT.9.4.3. Bir üçgenden hareketle ona benzer üçgenler oluşturma ile ilgili yansıtma yapabilme",
+                "MAT.9.4.4. Tales, Öklid ve Pisagor teoremlerini ispatlayabilme",
+                "MAT.9.4.5. Eşlik ve benzerlikle ilgili çıkarım ve teoremleri içeren problemleri çözebilme"
+              ],
+              "concepts": [
+                "benzerlik",
+                "dönme dönüşümü",
+                "eşlik",
+                "Öklid teoremi",
+                "Pisagor teoremi",
+                "Tales teoremi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/83"
+            },
+            {
+              "id": 24,
+              "title": "5. Tema: Algoritma Ve Bilişim",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin gerçek yaşam durumu veya sayılar teorisine ilişkin problemlere algoritma temelli çözümler geliştirebilmeleri, mantık bağlaçları ile niceleyicilerin problem durumlarındaki anlamlarını çözümleyebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.5.1. Algoritma temelli yaklaşımlarla problem çözebilme",
+                "MAT.9.5.2. Algoritmik yapılar içerisindeki mantık bağlaçlarını ve niceleyicileri çözümleyebilme",
+                "MAT.9.5.3. Mantık bağlaçları ve niceleyicilerin algoritmalarda kullanımına yönelik edindiği deneyimi farklı matematiksel görev ve problemlere yansıtabilme"
+              ],
+              "concepts": [
+                "akış şeması",
+                "algoritma",
+                "çizge",
+                "mantık bağlaçları",
+                "niceleyiciler",
+                "sözde kod",
+                "şifreleme"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/24"
+            },
+            {
+              "id": 91,
+              "title": "6. Tema: İstatistiksel Araştırma Süreci",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin tek nicel değişkenli veriye dayalı istatistiksel araştırma gerektiren gerçek yaşam durumları bağlamında bir istatistiksel araştırma süreci yürütebilmeleri ve başkaları tarafından oluşturulan tek nicel değişken içeren veri dağılımlarına ilişkin istatistiksel görsel, özet, sonuç, yorum, çıkarım ve/veya tahminleri eleştirel bir bakış açısıyla değerlendirebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.6.1. Tek nicel değişkenli veri dağılımları ile çalışabilme ve tek nicel değişken içeren veriye dayalı karar verebilme",
+                "MAT.9.6.2. Başkaları tarafından oluşturulan tek nicel değişkenli veri dağılımlarına ilişkin istatistiksel sonuç veya yorumları tartışabilme"
+              ],
+              "concepts": [
+                "çeyrekler açıklığı",
+                "değişebilirlik",
+                "evren",
+                "histogram",
+                "kutu grafiği",
+                "nicel veri dağılımı",
+                "örneklem",
+                "standart sapma"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/91"
+            },
+            {
+              "id": 97,
+              "title": "7. Tema: Veriden Olasılığa",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin olayların olasılığını deney yaparak tahmin edebilmeleri, deneysel ve teorik olarak inceleyip çıkarımlarda bulunabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.9.7.1. Olayların olasılığını gözleme dayalı tahmin edebilme",
+                "MAT.9.7.2. Olayların olasılığına ilişkin tümevarımsal akıl yürütebilme"
+              ],
+              "concepts": [
+                "ayrık olay",
+                "ayrık olmayan olay",
+                "çıktı",
+                "deney",
+                "deneysel olasılık",
+                "olay",
+                "örnek uzay",
+                "teorik olasılık"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/97"
+            }
+          ]
+        },
+        {
+          "dersId": 29,
+          "dersAdi": "Müzik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 586,
+              "title": "1. Tema: Müzik Dili",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/586"
+            },
+            {
+              "id": 587,
+              "title": "2. Tema: Müzik Kültürü",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/587"
+            },
+            {
+              "id": 588,
+              "title": "3. Tema: Müziksel Tasarım",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/588"
+            }
+          ]
+        },
+        {
+          "dersId": 24,
+          "dersAdi": "Tarih Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 26,
+              "title": "1. Ünite : Geçmişin İnşa Sürecinde Tarih",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin tarih öğrenmenin bireye ve topluma faydaları, tarihin doğası, tarihsel",
+              "outcomes": [
+                "TAR.9.1.1. Tarih öğrenmenin bireye ve topluma faydalarını yorumlayabilme",
+                "TAR.9.1.2. Tarihin doğasını farklı kaynaklar üzerinden inceleyebilme",
+                "TAR.9.1.3. Tarihsel bilginin üretim sürecini çözümleyebilme",
+                "TAR.9.1.4. Dijitalleşmenin tarih araştırma ve yazımının dönüşümüne etkisini değerlendirebilme"
+              ],
+              "concepts": [
+                "arşiv",
+                "dijitalleşme",
+                "geçmiş",
+                "kanıt",
+                "olay",
+                "olgu",
+                "tarih",
+                "tarihçi",
+                "tarihsel bilgi",
+                "tarihsel zaman",
+                "yapay zekâ"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/26"
+            },
+            {
+              "id": 27,
+              "title": "2. Ünite : Eski Çağ Medeniyetleri",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin Tarım Devrimi’nin Eski Çağ medeniyetlerindeki yerleşmeye ve ekonomik faaliyetlere etkisi; Eski Çağ’daki farklı medeniyetlerin yönetim, ordu, hukuk, inanç, bilim, sanat anlayışları ve Türklerde konargöçer yaşamın özellikleri hakkında gerekli bilgi, beceri ve değerleri kazanmaları amaçlanmaktadır.",
+              "outcomes": [
+                "TAR.9.2.1. Tarım Devrimi’nin Eski Çağ medeniyetlerindeki yerleşmeye ve ekonomik faaliyetlere etkisini değerlendirebilme",
+                "TAR.9.2.2. Eski Çağ’daki farklı medeniyetlerin yönetim ve ordu sistemlerini özetleyebilme",
+                "TAR.9.2.3. Eski Çağ medeniyetlerinde hukukun toplumsal düzeni sağlamadaki rolünü sorgulayabilme",
+                "TAR.9.2.4. Eski Çağ toplumlarındaki inançlar ile bilim ve sanat anlayışları arasındaki ilişkiyiyorumlayabilme",
+                "TAR.9.2.5. Türklerde konargöçer yaşama ilişkin bakış açısı geliştirebilme"
+              ],
+              "concepts": [
+                "artı ürün",
+                "kağan",
+                "konargöçer",
+                "kurultay",
+                "medeniyet",
+                "onlu sistem",
+                "piramit",
+                "saban",
+                "senato",
+                "töre",
+                "yazıt",
+                "ziggurat"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/27"
+            },
+            {
+              "id": 29,
+              "title": "3. Ünite : Orta Çağ Medeniyetleri",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin Orta Çağ’da yaşanan kitlesel göçlerin Avrupa ve Asya’da oluşturduğu değişim, Orta Çağ’daki başlıca devletlerin yönetim ve ordu yapıları, Orta Çağ’daki ticaret yollarının kendi çevresinde meydana getirdiği etki ile Orta Çağ’daki başlıca medeniyet havzalarının bilim, kültür ve sanat anlayışları hakkında gerekli bilgi, beceri ve değerleri kazanmaları amaçlanmaktadır.",
+              "outcomes": [
+                "TAR.9.3.1. Orta Çağ’da yaşanan kitlesel göçlerin Avrupa ve Asya’da oluşturduğu değişimi neden ve sonuçlarıyla birlikte yorumlayabilme",
+                "TAR.9.3.2. Orta Çağ’daki başlıca devletlerin yönetim ve ordu yapılarını karşılaştırabilme",
+                "TAR.9.3.3. Orta Çağ’daki ticaret yollarının kendi çevresinde meydana getirdiği etkiyi sorgulayabilme",
+                "TAR.9.3.4. Orta Çağ’daki başlıca medeniyet havzalarının bilim, kültür ve sanata etkilerine ilişkin oluşturduğu ürünleri paylaşabilme"
+              ],
+              "concepts": [
+                "divan",
+                "feodalite",
+                "hicret",
+                "hilafet",
+                "kale",
+                "kervan",
+                "kervansaray",
+                "mevali",
+                "skolastik düşünce"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/29"
+            }
+          ]
+        },
+        {
+          "dersId": 17,
+          "dersAdi": "Türk Dili Ve Edebiyatı Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 76,
+              "title": "1. Tema: Sözün İnceliği",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Edebiyat dünyasına giriş niteliğindeki bu temada estetik değer, yaratıcılık, hayal gücü, imge, sembol, çağrışım gibi temel kavramlar üzerinden öğrencilere edebiyatın derinliklerini keşfetme fırsatı verilmesi amaçlanmaktadır. Edebî söyleyişin günlük söyleyişten farkı vurgulanır ve edebî eserlerde kullanılan her bir sözün özenle belirlendiğinin, sözlerin anlamı ve anlatımı doğrudan etkilediğinin farkına varılır. Sözün ",
+              "outcomes": [],
+              "concepts": [
+                "açık ve örtük ileti",
+                "çağrışım",
+                "edebî dil",
+                "gerçeklik",
+                "günlük dil",
+                "hayal gücü",
+                "imge",
+                "kurmaca",
+                "sembol",
+                "sürükleyicilik",
+                "yaratıcılık"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/76"
+            },
+            {
+              "id": 101,
+              "title": "2. Tema: Anlam Arayışı",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada edebî eserlerde içeriğin anlaşılması ve metnin derinliğinin kavranabilmesi için konu, ana duygu, ana düşünce gibi unsurların bir bütünün parçaları olduğu üzerinde durularak öğrencilerin edebî metinleri analiz etme yeteneklerinin geliştirilmesi amaçlanmaktadır. İçerikle ilişkili unsurlar metnin derinliğini ve iç yapısını belirlediğinden bunların incelenmesiyle metnin katmanları keşfedilip yorumlanır, böylece",
+              "outcomes": [],
+              "concepts": [
+                "açık ileti",
+                "ana duygu",
+                "ana düşünce",
+                "çağrışım",
+                "konu",
+                "örtük ileti",
+                "tema",
+                "yardımcı düşünce",
+                "yazarın tutumu",
+                "yazar-metin ilişkisi",
+                "yazma amacı"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/101"
+            },
+            {
+              "id": 106,
+              "title": "3. Tema: Anlamın Yapı Taşları",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada edebî inceleme ve değerlendirme sürecinin önemli unsurlarından olan metinde yapı konusu üzerinde durulur. Öğrencilerin metinleri olay, kişi, mekân, zaman gibi yapı unsurları bakımından tahlil edebilmeleri amaçlanmaktadır. Yapı unsurlarının metne ve anlama katkısı değerlendirilirken öğrencilere edebî eserleri kapsamlı bir bakış açısıyla inceleyebilme imkânı sunulur.",
+              "outcomes": [],
+              "concepts": [
+                "ahenk unsurları (ölçü",
+                "kafiye",
+                "redif",
+                "durak",
+                "kafiye düzeni vb.)",
+                "anlatıcı",
+                "bakış açısı",
+                "bilgi görseli",
+                "giriş-gelişme-sonuç",
+                "kültürel farkındalık",
+                "mekân",
+                "nesnellik"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/106"
+            },
+            {
+              "id": 112,
+              "title": "4. Tema: Dilin Zenginliği",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "“Dilin Zenginliği” temasında Türkçenin zengin söz varlığı, kendine özgü dil özellikleri ve anlam oluşturmadaki esnek yapısıyla duygu, düşünce ve bilgiyi ifade edebilme gücünün metinler aracılığıyla keşfedilmesi amaçlanmaktadır. Bu doğrultuda edebiyatta üslup kavramı üzerinde durulur, edebî ve öğretici metinlerden hareketle üslup özelliklerini tanımaya yönelik metin incelemeleri yapılır. Öğrencilerin, üslubu oluşturan",
+              "outcomes": [],
+              "concepts": [
+                "anlatım özellikleri (duruluk",
+                "akıcılık",
+                "yalınlık",
+                "özgünlük",
+                "tutarlılık vb.)",
+                "anlatım teknikleri (geriye dönüş",
+                "monolog",
+                "diyalog vb.)",
+                "düşünceyi geliştirme yolları (tanımlama",
+                "karşılaştırma vb.)",
+                "edebî dil",
+                "öğretici metin"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/112"
+            }
+          ]
+        }
+      ]
+    },
+    "10. Sınıf": {
+      "sinifId": 12,
+      "syncedAt": "2026-12-07T10:34:08.957554",
+      "dersler": [
+        {
+          "dersId": 30,
+          "dersAdi": "Beden Eğitimi ve Spor Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 604,
+              "title": "1. Tema: Zindelik Ve Fiziksel Aktivite",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/604"
+            },
+            {
+              "id": 605,
+              "title": "2. Tema: Spor Eğitimi",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/605"
+            },
+            {
+              "id": 606,
+              "title": "3. Tema: Spor Kültürü",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/beden-egitimi-ve-spor-dersi/unite/606"
+            }
+          ]
+        },
+        {
+          "dersId": 21,
+          "dersAdi": "Biyoloji Dersi",
+          "unitCount": 2,
+          "uniteler": [
+            {
+              "id": 8,
+              "title": "1. Tema: Enerji",
+              "url": "biyoloji-dersi",
+              "duzeyId": null,
+              "summary": "Bu temanın içeriğini canlı yaşamında enerjinin önemi, besinlerden enerji eldesi ve enerji metabolizması oluşturmaktadır. Tema kapsamında öğrencilerin canlı yaşamının devamlılığı için enerjinin neden gerekli olduğunu sorgulamaları, besinlerden elde edilen enerjinin metabolik süreçlere katkısına ve insanda enerji eldesi için sindirim, emilim ve taşımanın gerekliliğine dair bilimsel çıkarım yapmaları, fotosentez ve ferm",
+              "outcomes": [
+                "BİY.10.1.1. Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulayabilme",
+                "BİY.10.1.2. Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+                "BİY.10.1.3. Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapabilme",
+                "BİY.10.1.4. Kemosentez hakkında bilgi toplayabilme",
+                "BİY.10.1.5. Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırabilme",
+                "BİY.10.1.6. İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapabilme",
+                "BİY.10.1.7. Hücresel solunum reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+                "BİY.10.1.8. Farklı besin gruplarından enerji eldesi süreçlerini karşılaştırabilme",
+                "BİY.10.1.9. Fermantasyon ile ilgili deney yapabilme",
+                "BİY.10.1.10. Besinlerden elde edilen enerjinin canlının metabolik süreçlerine katkısı ile ilgili bilimsel çıkarım yapabilme"
+              ],
+              "concepts": [
+                "ışık enerjisi",
+                "kimyasal enerji",
+                "pigment",
+                "fotoliz",
+                "Calvin döngüsü",
+                "sindirim",
+                "sindirim sistemi",
+                "emilim",
+                "hücresel solunum",
+                "fermantasyon",
+                "elektron taşıma sistemi",
+                "ATP sentezi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/biyoloji-dersi/unite/8"
+            },
+            {
+              "id": 10,
+              "title": "2. Tema: Ekoloji",
+              "url": "biyoloji-dersi",
+              "duzeyId": null,
+              "summary": "Bu temanın içeriğini ekosistemler ve ekolojik sürdürülebilirlik oluşturmaktadır. Tema",
+              "outcomes": [
+                "BİY.10.2.1. Ekosistemin cansız ve canlı bileşenleri arasındaki ilişkileri çözümleyebilme",
+                "BİY.10.2.2. Komünitelerde ve popülasyonlarda görülen etkileşimleri ve değişimleri sorgulayabilme",
+                "BİY.10.2.3. Ekosistemdeki enerji akışıyla ilgili tümevarımsal akıl yürütebilme",
+                "BİY.10.2.4. Madde döngüleri ile ilgili bilimsel model oluşturabilme",
+                "BİY.10.2.5. Ekolojik sürdürülebilirliğin önemini yorumlayabilme",
+                "BİY.10.2.6. Çevresinde sürdürülebilirliği kısıtlayan durumlarla ilgili gözleme dayalı tahmin yapabilme",
+                "BİY.10.2.7. Ekolojik ayak izini küçültebilme yollarını bilimsel olarak sorgulayabilme",
+                "BİY.10.2.8. Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme",
+                "BİY.10.2.9. Çevresinde atık yönetimi konusunda yapılan çalışmalarla ilgili bilgi toplayabilme"
+              ],
+              "concepts": [
+                "rekabet",
+                "süksesyon",
+                "erozyon",
+                "endemik",
+                "iklim değişikliği",
+                "ötrofikasyon",
+                "çevre direnci",
+                "taşıma kapasitesi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/biyoloji-dersi/unite/10"
+            }
+          ]
+        },
+        {
+          "dersId": 22,
+          "dersAdi": "Coğrafya Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 56,
+              "title": "1. Ünite: Coğrafyanın Doğası",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede coğrafyanın konum, zaman, mekân, hareket, bölge, sürdürülebilirlik gibi temel kavramları çerçevesinde örnek olay, olgu veya mekândan yararlanılarak coğrafi bakış açısı kazandırılabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.10.1.1. Örnek olay, olgu ve/veya mekânı coğrafyanın temel kavramları ile ilişkilendirebilme"
+              ],
+              "concepts": [
+                "coğrafi bakış",
+                "dağılış",
+                "değişim",
+                "hareket",
+                "konum",
+                "mekân",
+                "zaman"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/56"
+            },
+            {
+              "id": 58,
+              "title": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede CBS ve uzaktan algılamaya yönelik uygulama alanlarının özetlenebilmesi, mekânsal verilerin haritalara aktarılmasında kullanılan vektör veri yapısının harita oluşturma yoluyla kazandırılabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.10.2.1. Örnek uygulamalar üzerinden CBS ve uzaktan algılamanın kullanım alanlarını özetleyebilme",
+                "COĞ.10.2.2. Mekânsal bilgi teknolojilerini kullanarak altlık haritalar üzerinde mekânsal veriler oluşturabilme"
+              ],
+              "concepts": [
+                "CBS",
+                "uydu görüntüsü",
+                "uzaktan algılama",
+                "veri"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/58"
+            },
+            {
+              "id": 63,
+              "title": "3. Ünite: Doğal Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede levha tektoniğinin sistemsel süreci ve bu süreci oluşturan bileşenlerin çözümlenebilmesi, yeryüzünü şekillendiren süreçler ile yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçlerinin iklim ve kayaç özellikleriyle ilişkisinin anlamlandırılabilmesi,",
+              "outcomes": [
+                "COĞ.10.3.1. Yerkürenin tektonik yapısını çözümleyebilme",
+                "COĞ.10.3.2. Yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri yapılandırabilme",
+                "COĞ.10.3.3. Yeryüzü şekillerinin oluşumunu aşınım ve birikim süreçleri açısından çözümleyebilme",
+                "COĞ.10.3.4. Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha/sanal saha çalışmalarıyla araştırabilme",
+                "COĞ.10.3.5. Yakın çevresindeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme"
+              ],
+              "concepts": [
+                "alüvyal",
+                "antroposen",
+                "aşınma",
+                "birikme",
+                "çözünme",
+                "deprem",
+                "fay",
+                "jeolojik zaman",
+                "jeotermal",
+                "karstlaşma",
+                "kayaç döngüsü (kayaç çevrimi)",
+                "levha"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/63"
+            },
+            {
+              "id": 81,
+              "title": "4. Ünite: Beşerî Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede yerleşme yeri seçimi ve yerleşmelerin gelişiminde etkili olan faktörlerin sorgulanabilmesi ile yerleşmelerin fonksiyonlarına göre sınıflandırılabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.10.4.1. Yerleşme yeri seçiminde ve yerleşmelerin gelişiminde etkili olan coğrafi faktörleri sorgulayabilme",
+                "COĞ.10.4.2. Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme"
+              ],
+              "concepts": [
+                "bağlantı",
+                "konum",
+                "mekân",
+                "şehir",
+                "yerleşme",
+                "yerleşme fonksiyonu"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/81"
+            },
+            {
+              "id": 89,
+              "title": "5. Ünite: Ekonomik Faaliyetler Ve Etkileri",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede ekonomik faaliyetlerin özelliklerinden yola çıkılarak bu faaliyet alanlarının birincil, ikincil, üçüncül, dördüncül ve beşincil sektörler şeklinde sınıflandırılabilmesi; ülke ekonomilerinin sektörel yapısını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden ülkelerin gelişmişlik düzeylerinin karşılaştırılabilmesi; ekonomik faaliyetlerin Türkiye ekonomisindeki yeri ve öneminin hazırlanan tablo, gr",
+              "outcomes": [
+                "COĞ.10.5.1. Ekonomik faaliyetleri sektörlere göre sınıflandırabilme",
+                "COĞ.10.5.2. Ekonomik sektörlerin dağılımını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden farklı gelişmişlik seviyesine sahip ülkeleri karşılaştırabilme",
+                "COĞ.10.5.3. Ekonomik sektörlerin Türkiye ekonomisindeki yeri ve önemini gösteren tablo, grafik, şekil ve/veya diyagram hazırlayabilme"
+              ],
+              "concepts": [
+                "ekonomik faaliyet",
+                "ekonomik sektör",
+                "gayrisafi millî hasıla (GSMH)",
+                "gayrisafi yurt içi hasıla (GSYİH)",
+                "gelişmişlik",
+                "istihdam"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/89"
+            },
+            {
+              "id": 94,
+              "title": "6. Ünite: Afetler Ve Sürdürülebilir Çevre",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede farklı ülkelerin afetle mücadele uygulamalarının sorgulanabilmesi, afete dirençli yaşam alanlarının coğrafi koşullar bağlamında tanımlanabilmesi, afetlerden korunma uygulamalarına mekânın özelliklerine göre karar verilebilmesi ve afetlerden korunmada bilinç oluşturmanın faydalarının yansıtılabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.10.6.1. Afetlerle mücadelede iyi uygulama örneklerini sorgulayabilme",
+                "COĞ.10.6.2. Afete dirençli yaşam alanlarının coğrafi koşullarını çözümleyebilme",
+                "COĞ.10.6.3. Mekânın özelliklerine göre afetlerden korunma uygulamalarına karar verebilme",
+                "COĞ.10.6.4. Afetlerden korunma amacı ile afet bilinci oluşturmanın faydalarını yansıtabilme"
+              ],
+              "concepts": [
+                "afet bilinci",
+                "afete dirençli toplum",
+                "afete dirençli yaşam alanı",
+                "Yeşil Vatan"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/94"
+            },
+            {
+              "id": 98,
+              "title": "7. Ünite: Bölgeler, Ülkeler Ve Küresel Bağlantılar",
+              "url": "cografya-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede Türk kültürünün genel özellikleri, doğduğu ve yayıldığı yerler ile bu yerlerin ortak yönleri hakkında bilgi sahibi olunabilmesi amaçlanmaktadır.",
+              "outcomes": [
+                "COĞ.10.7.1. Türk dünyasının ortak kültürel özellikleri hakkında analojik çıkarım yapabilme"
+              ],
+              "concepts": [
+                "kültür ocağı",
+                "kültürel miras",
+                "Türkistan",
+                "Türk dünyası",
+                "Türk kültürü"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/cografya-dersi/unite/98"
+            }
+          ]
+        },
+        {
+          "dersId": 23,
+          "dersAdi": "Felsefe Dersi",
+          "unitCount": 9,
+          "uniteler": [
+            {
+              "id": 30,
+              "title": "1. Ünite: Felsefenin Doğası",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin felsefenin anlamını, gelişim sürecini, özelliklerini, farklı alanlarla ilişkisini ve işlevini sorgulaması amaçlanmaktadır.",
+              "outcomes": [
+                "FEL.10.1.1. Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme"
+              ],
+              "concepts": [
+                "bilgelik",
+                "felsefe",
+                "filozof",
+                "refleksiyon",
+                "sorgulama"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/30"
+            },
+            {
+              "id": 32,
+              "title": "2. Ünite: Felsefe, Mantık Ve Argümantasyon",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin düşünme ve dil ilişkisini, mantık ve argümantasyon ile ilgili kavramları",
+              "outcomes": [
+                "FEL.10.2.1. Düşünme ve dil ilişkisini yapılandırabilme",
+                "FEL.10.2.2. Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme."
+              ],
+              "concepts": [
+                "akıl yürütme",
+                "argüman",
+                "dil",
+                "düşünme",
+                "mantık",
+                "safsata",
+                "tutarlılık"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/32"
+            },
+            {
+              "id": 35,
+              "title": "3. Ünite: Varlık Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin varlık felsefesinin temel kavram, konu ve problemlerini açıklayarak bu alandaki düşünce ve argümanlar üzerine felsefi muhakeme yapması amaçlanmaktadır.",
+              "outcomes": [
+                "FEL.10.3.1. Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "fenomen",
+                "idea",
+                "madde",
+                "oluş",
+                "öz",
+                "töz",
+                "varlık",
+                "varoluş"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/35"
+            },
+            {
+              "id": 38,
+              "title": "4. Ünite: Bilgi Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin bilgi felsefesinin temel kavram, konu ve problemlerini açıklayarak",
+              "outcomes": [
+                "FEL.10.4.1. Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "bilgi",
+                "doğruluk",
+                "gerçeklik"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/38"
+            },
+            {
+              "id": 41,
+              "title": "5. Ünite: Ahlak Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin ahlak felsefesinin temel kavram, konu ve problemlerini açıklayarak",
+              "outcomes": [
+                "FEL.10.5.1. Ahlak felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "ahlak",
+                "erdem",
+                "etik",
+                "iyi",
+                "kötü",
+                "özgürlük",
+                "sorumluluk",
+                "vicdan"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/41"
+            },
+            {
+              "id": 46,
+              "title": "6. Ünite: Estetik Ve Sanat Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin estetik ve sanat felsefesinin temel kavram, konu ve problemlerini",
+              "outcomes": [
+                "FEL.10.6.1. Estetik ve sanat felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "estetik",
+                "hoş",
+                "güzellik",
+                "sanat",
+                "sanat eseri"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/46"
+            },
+            {
+              "id": 51,
+              "title": "7. Ünite: Siyaset Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin siyaset felsefesinin temel kavram, konu ve problemlerini açıklayarak",
+              "outcomes": [
+                "FEL.10.7.1. Siyaset felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "adalet",
+                "birey",
+                "devlet",
+                "eşitlik",
+                "iktidar",
+                "özgürlük",
+                "toplum",
+                "ütopya"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/51"
+            },
+            {
+              "id": 60,
+              "title": "8. Ünite: Din Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin din felsefesinin temel kavram, konu ve problemlerini açıklayarak",
+              "outcomes": [
+                "FEL.10.8.1. Din felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "din",
+                "ibadet",
+                "iman",
+                "inanç",
+                "kutsal",
+                "mucize",
+                "Tanrı",
+                "vahiy"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/60"
+            },
+            {
+              "id": 62,
+              "title": "9. Ünite: Bilim Felsefesi",
+              "url": "felsefe-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin bilim felsefesinin temel kavram, konu ve problemlerini açıklayarak",
+              "outcomes": [
+                "FEL.10.9.1. Bilim felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+              ],
+              "concepts": [
+                "bilim",
+                "bilimsel yöntem",
+                "gözlem",
+                "hipotez",
+                "kuram",
+                "paradigma",
+                "yasa"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/felsefe-dersi/unite/62"
+            }
+          ]
+        },
+        {
+          "dersId": 19,
+          "dersAdi": "Fizik Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 100,
+              "title": "1. Ünite: Kuvvet Ve Hareket",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin yatay doğrultuda sabit hızlı ve sabit ivmeli hareketi açıklamaları, ivme ve hız değişimi arasındaki ilişkiyi yorumlamaları amaçlanmaktadır.",
+              "outcomes": [
+                "FİZ.10.1.1. Yatay doğrultuda sabit hızlı hareket ile ilgili tümevarımsal akıl yürütebilme",
+                "FİZ.10.1.2. İvme ve hız değişimi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+                "FİZ.10.1.3. Yatay doğrultuda sabit ivmeyle hareket eden cisimlerin hareket grafiklerinden elde edilen matematiksel modelleri yorumlayabilme"
+              ],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/100"
+            },
+            {
+              "id": 108,
+              "title": "2. Ünite: Enerji",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin yapılan işin büyüklüğünü hesaplaması; iş, enerji ve güç arasındaki ilişkiye yönelik çıkarım yapması, güç hesapları yapması, enerji biçimlerini karşılaştırması, mekanik enerjinin korunumuna yönelik hesaplamalar yapması, yenilenebilen ve yenilenemeyen enerji kaynaklarını karşılaştırması amaçlanmaktadır.",
+              "outcomes": [
+                "FİZ.10.2.1. Kuvvet-yer değiştirme grafiği kullanılarak iş ile ilgili tümevarımsal akıl yürütebilme",
+                "FİZ.10.2.2. İş, enerji ve güç kavramlarına ilişkin çıkarım yapabilme",
+                "FİZ.10.2.3. Enerji biçimlerini karşılaştırabilme",
+                "FİZ.10.2.4. Mekanik enerjiyi çözümleyebilme",
+                "FİZ.10.2.5. Yenilenebilen ve yenilenemeyen enerji kaynaklarını karşılaştırabilme"
+              ],
+              "concepts": [
+                "iş",
+                "enerji",
+                "güç",
+                "enerji biçimi",
+                "mekanik enerji",
+                "mekanik enerjinin korunumu",
+                "yenilenebilen enerji",
+                "yenilenemeyen enerji"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/108"
+            },
+            {
+              "id": 111,
+              "title": "3. Ünite: Elektrik",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin elektrik akımının günlük hayattaki yerinin farkına varmaları, basit elektrik devrelerinde elektrik akımının oluşumunu sağlayan sebepleri çözümlemeleri, elektrik akımının işlevsel tanımını yapmaları, potansiyel fark, direnç ve elektrik akımının ölçümü ve bu kavramlar arasındaki ilişkiyi analiz etmeleri amaçlanmaktadır. Ayrıca öğrencilerin dirençlerin bağlanma türüne göre eşdeğer direnci hesapla",
+              "outcomes": [
+                "FİZ.10.3.1. Basit elektrik devresinde potansiyel fark, elektrik akımı ve direnç kavramlarının tanımına ilişkin analojik akıl yürütebilme",
+                "FİZ.10.3.2. Elektrik yükünün hareketi üzerinden elektrik akımı kavramını çözümleyebilme",
+                "FİZ.10.3.3. Ohm Yasası ile ilgili tümevarımsal akıl yürütebilme",
+                "FİZ.10.3.4. Dirençlerin bağlanma türüne göre eşdeğer dirence ilişkin bilimsel çıkarım yapabilme",
+                "FİZ.10.3.5. Üreteçlerin bağlanma türüne göre devreye sağladıkları potansiyel farka ilişkin bilimsel çıkarım yapabilme",
+                "FİZ.10.3.6. Elektrik akımının oluşturabileceği tehlikelere karşı alınması gereken önlemlerle ilgili bilgi toplayabilme",
+                "FİZ.10.3.7. Topraklama olayının önemini sorgulayabilme"
+              ],
+              "concepts": [
+                "elektrik akımı",
+                "potansiyel fark",
+                "direnç",
+                "Ohm Yasası",
+                "kısa devre",
+                "eşdeğer direnç",
+                "topraklama"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/111"
+            },
+            {
+              "id": 122,
+              "title": "4. Ünite: Dalgalar",
+              "url": "fizik-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin periyodik hareketlere ilişkin deneyimlerini yansıtmaları, dalgaların temel kavramlarını tanımlamaları, dalgaları özelliklerine göre sınıflandırmaları ve dalgaların yayılma süratini etkileyen etmenleri gözlemlemeleri, su dalgalarında yansıma ve kırılma olaylarına ilişkin çıkarımlar yapmaları, rezonans ve depreme ilişkin kavramları",
+              "outcomes": [
+                "FİZ.10.4.1. Periyodik hareketlere ilişkin deneyimlerini yansıtabilme",
+                "FİZ.10.4.2. Dalgaların temel kavramlarına ilişkin operasyonel tanımlama yapabilme",
+                "FİZ.10.4.3. Dalgaları özelliklerine göre sınıflandırabilme",
+                "FİZ.10.4.4. Dalgaların yayılma süratini etkileyen etmenlere ilişkin bilimsel gözleme dayalı tahmin yapabilme",
+                "FİZ.10.4.5. Su dalgalarında yansıma ve kırılma ile ilgili tümevarımsal akıl yürütebilme",
+                "FİZ.10.4.6. Rezonans ve depreme ilişkin kavramlar üzerinden depremi sorgulayabilme",
+                "FİZ.10.4.7. Depremle ilgili bilimsel model oluşturabilme"
+              ],
+              "concepts": [
+                "periyodik hareket",
+                "salınım hareketi",
+                "dalga tepesi",
+                "dalga çukuru",
+                "dalga boyu",
+                "frekans",
+                "periyot",
+                "genlik",
+                "dalgaların yayılma sürati",
+                "mekanik dalga",
+                "elektromanyetik dalga",
+                "titreşim doğrultusu"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/fizik-dersi/unite/122"
+            }
+          ]
+        },
+        {
+          "dersId": 28,
+          "dersAdi": "Görsel Sanatlar Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 571,
+              "title": "1. Tema: Sanata Bakış",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/571"
+            },
+            {
+              "id": 572,
+              "title": "2. Tema: Çizgiden Boyuta",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/572"
+            },
+            {
+              "id": 573,
+              "title": "3. Tema: Zamanın İzinde Sanat",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/573"
+            },
+            {
+              "id": 574,
+              "title": "4. Tema: Sanat Ve Teknoloji Evreni",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/gorsel-sanatlar-dersi/unite/574"
+            }
+          ]
+        },
+        {
+          "dersId": 39,
+          "dersAdi": "İngilizce Dersi (9-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 541,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/541"
+            },
+            {
+              "id": 542,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/542"
+            },
+            {
+              "id": 543,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/543"
+            },
+            {
+              "id": 544,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/544"
+            },
+            {
+              "id": 545,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/545"
+            },
+            {
+              "id": 546,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/546"
+            },
+            {
+              "id": 547,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/547"
+            },
+            {
+              "id": 548,
+              "title": "Regular Upper Secondary-Year 10-Level: B1.2 Theme 8: Lıfe In The Unıverse & The Future",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-9-12/unite/548"
+            }
+          ]
+        },
+        {
+          "dersId": 27,
+          "dersAdi": "İngilizce Dersi (Hazırlık-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 509,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/509"
+            },
+            {
+              "id": 510,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/510"
+            },
+            {
+              "id": 511,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/511"
+            },
+            {
+              "id": 512,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/512"
+            },
+            {
+              "id": 513,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/513"
+            },
+            {
+              "id": 514,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/514"
+            },
+            {
+              "id": 515,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/515"
+            },
+            {
+              "id": 516,
+              "title": "Upper Secondary-Year 10 (After Prep)-Level: B2.2 - Theme 8: Lıfe In The Unıverse & The Future",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/ingilizce-dersi-hazirlik-12/unite/516"
+            }
+          ]
+        },
+        {
+          "dersId": 20,
+          "dersAdi": "Kimya Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 138,
+              "title": "1. Tema: Etkileşim",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema Kimyasal Tepkimeler ve Gazlar olmak üzere iki farklı bölümden oluşmaktadır. Bu temada öğrencilerin kimyasal değişimlere ilişkin bilimsel gözlem yapmaları ve model oluşturmaları, kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapmaları, mol kavramına ilişkin operasyonel tanımlama yapmaları, stokiyometrik hesaplamalara ilişkin tümdengelimsel akıl yürütmeleri, gazların özelliklerine ilişkin ",
+              "outcomes": [
+                "KİM.10.1.1. Kimyasal değişimlere ilişkin kanıtları belirlemeye yönelik bilimsel gözlem yapabilme",
+                "KİM.10.1.2. Kimyasal tepkimelerin oluşumunu açıklamak için bilimsel model oluşturabilme",
+                "KİM.10.1.3. Kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapabilme",
+                "KİM.10.1.4. Mol kavramına ilişkin operasyonel tanımlama yapabilme",
+                "KİM.10.1.5. Saf maddelerin ölçülebilir özellikleri arasındaki ilişkileri belirlemeye yönelik tümdengelimsel akıl yürütebilme",
+                "KİM.10.1.6. Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme",
+                "KİM.10.1.7. Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme",
+                "KİM.10.1.8. Gazların özelliklerine ilişkin bilimsel gözlem yapabilme",
+                "KİM.10.1.9. Gazların özellikleri arasındaki ilişkileri bilimsel sorgulayabilme",
+                "KİM.10.1.10. İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme",
+                "KİM.10.1.11. Gazların farklı ortamlarda yayılmasına ilişkin deney yapabilme"
+              ],
+              "concepts": [
+                "asit-baz tepkimesi",
+                "çökelme tepkimesi",
+                "difüzyon",
+                "efüzyon",
+                "gaz basıncı",
+                "hacim",
+                "ideal gaz",
+                "indirgenme-yükseltgenme tepkimesi (redoks)",
+                "kimyasal tepkime",
+                "mol",
+                "mutlak sıcaklık",
+                "sınırlayıcı bileşen"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/138"
+            },
+            {
+              "id": 159,
+              "title": "2. Tema: Çeşitlilik",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema Çözeltiler bölümünden oluşmaktadır. Bu temada öğrencilerin çözünme sürecine ilişkin bilimsel model oluşturmaları, farklı maddelerin birbiri içinde çözünebilirliğini kanıt kullanarak açıklamaları, çözünme olayını sınıflandırmaları, çözeltilerin derişimine ilişkin tümevarımsal akıl yürütmeleri, çözünürlük kavramına ilişkin operasyonel tanımlama yapmaları, çözünürlüğe etki eden faktörleri belirlemeye yönelik kan",
+              "outcomes": [
+                "KİM.10.2.1. Çözünme sürecine ilişkin bilimsel model oluşturabilme",
+                "KİM.10.2.2. Farklı maddelerin birbiri içinde çözünebilirliğini kanıt kullanarak açıklayabilme",
+                "KİM.10.2.3. Çözünme olayını sınıflandırabilme",
+                "KİM.10.2.4. Çözünürlük kavramına ilişkin operasyonel tanımlama yapabilme",
+                "KİM.10.2.5. Çözünürlüğe etki eden faktörleri belirlemeye yönelik kanıt kullanabilme",
+                "KİM.10.2.6. Çözeltileri sınıflandırabilme",
+                "KİM.10.2.7. Çözeltilerin molar derişimine ilişkin tümevarımsal akıl yürütebilme",
+                "KİM.10.2.8. Çözünen maddenin tanecik sayısının çözeltilerin kaynama ve donma noktasına etkisini belirlemeye yönelik hipotez oluşturabilme"
+              ],
+              "concepts": [
+                "aşırı doymuş çözelti",
+                "çözelti",
+                "çözücü",
+                "çözünen",
+                "çözünme",
+                "çözünürlük",
+                "derişik çözelti",
+                "doymuş çözelti",
+                "doymamış çözelti",
+                "elektrolit çözelti",
+                "elektrolit olmayan çözelti",
+                "iyonik çözünme"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/159"
+            },
+            {
+              "id": 160,
+              "title": "3. Tema: Sürdürülebilirlik",
+              "url": "kimya-dersi",
+              "duzeyId": null,
+              "summary": "Bu tema Yeşil Kimya, Çevresel ve Ekolojik Sürdürülebilirlik bölümünden oluşmaktadır. Bu temada öğrencilerin çevresel ve ekolojik sürdürülebilirlik temelinde makro ve mikro ölçekli deneyler gerçekleştirmeleri, deneylerin atom ekonomisini, su ayak izini ve kimyasalların ekosisteme etkilerini belirlemeleri, yeşil kimyanın atom ekonomisi kavramı ile tanışmaları ve sürdürülebilir kalkınmanın 6. hedefine yönelik uygulama y",
+              "outcomes": [
+                "KİM.10.3.1. Kimya dersinde mikro ölçekli deney tercih etmenin sonuçlarını ekosistem açısından değerlendirebilme",
+                "KİM.10.3.2. Kimyasal tepkimeler sonucunda atmosferin doğasındaki değişimin ekosisteme etkilerine yönelik problem çözebilme"
+              ],
+              "concepts": [
+                "asit yağmurları",
+                "atom ekonomisi",
+                "emisyon ayak izi",
+                "hava kirliliği",
+                "küresel ısınma",
+                "makro ölçekli deney",
+                "mikro ölçekli deney",
+                "ozon azalımı",
+                "sera etkisi",
+                "sera gazı",
+                "su ayak izi"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/kimya-dersi/unite/160"
+            }
+          ]
+        },
+        {
+          "dersId": 18,
+          "dersAdi": "Matematik Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 260,
+              "title": "1. Tema: Geometrik Şekiller",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin dik üçgende trigonometrik oranlara (sinüs, kosinüs, tanjant, kotanjant), üçgenin yardımcı elemanlarına ve üçgenin alanına dair çıkarımlar yapabilmeleri; sinüs ve kosinüs teoremlerini doğrulayabilmeleri veya ispatlayabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.1.1. Dik üçgende trigonometrik oranlara (sinüs, kosinüs, tanjant, kotanjant) ve trigonometrik özdeşliklere ilişkin çıkarım yapabilme",
+                "MAT.10.1.2. Üçgenin yardımcı elemanlarının özellikleri ile ilgili çıkarım yapabilme",
+                "MAT.10.1.3. Üçgenin bir kenarı ve o kenara ait yüksekliğinin değişimine bağlı olarak alanının değişimine ilişkin çıkarım yapabilme",
+                "MAT.10.1.4. Sinüs ve kosinüs teoremlerini doğrulayabilme veya ispatlayabilme"
+              ],
+              "concepts": [
+                "ağırlık merkezi",
+                "alan",
+                "birim çember",
+                "çevrel çember",
+                "dış açıortay",
+                "dış teğet çember",
+                "iç açıortay",
+                "iç teğet çember",
+                "kenar orta dikme",
+                "kosinüs teoremi",
+                "sinüs teoremi",
+                "trigonometrik oranlar"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/260"
+            },
+            {
+              "id": 271,
+              "title": "2. Tema: İstatistiksel Araştırma Süreci",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin iki kategorik değişken arasındaki ilişkililiğe odaklanan gerçek yaşam durumları bağlamında bir istatistiksel araştırma süreci yürütebilmeleri; başkaları tarafından oluşturulan iki kategorik değişken arasındaki ilişkililiğe odaklanan veri dağılımlarına ilişkin istatistiksel görsel, özet, sonuç, yorum, çıkarım ve/veya tahminleri eleştirel bir bakış açısıyla değerlendirebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.2.1. İki kategorik değişkenli veri ile çalışabilme ve iki kategorik değişken arasındaki ilişkililiğe dayalı karar verebilme",
+                "MAT.10.2.2. Başkaları tarafından oluşturulan iki kategorik değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme"
+              ],
+              "concepts": [
+                "iki kategorik değişken",
+                "iki yönlü tablo",
+                "ilişkililik",
+                "koşullu göreli sıklıklar",
+                "kümeli sütun grafikleri",
+                "veri dağılımları"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/271"
+            },
+            {
+              "id": 244,
+              "title": "3. Tema: Sayılar",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin doğal sayıların asal çarpanları ve bölenlerine ilişkin çıkarım yapabilmeleri; en büyük ortak bölene (EBOB), en küçük ortak kata (EKOK) ve bir doğal sayının belirli doğal sayılara bölümünden kalanlara dair muhakeme yapabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.3.1. Bir doğal sayı ile asal çarpanları ve bölenleri arasındaki ilişkilere dair çıkarım yapabilme",
+                "MAT.10.3.2. Birden çok doğal sayının ortak bölenleriyle bunların en büyüğü ve ortak katlarıyla bunların en küçüğü arasındaki ilişkilere dair muhakeme yapabilme",
+                "MAT.10.3.3. Bir doğal sayının belirli doğal sayılara bölümünden kalanlarına dair muhakeme yapabilme"
+              ],
+              "concepts": [
+                "aralarında asal",
+                "asal sayı",
+                "bölen",
+                "bölme",
+                "bölüm",
+                "bölünebilme",
+                "çarpan",
+                "en büyük ortak bölen",
+                "en küçük ortak kat",
+                "kalan",
+                "kat",
+                "ortak bölen"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/244"
+            },
+            {
+              "id": 250,
+              "title": "4. Tema: Nicelikler Ve Değişimler",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin gerçek sayılarda fonksiyon olma şartlarını ve fonksiyonların nitel özelliklerini matematiksel temsillerle değerlendirebilmeleri; karesel, karekök ve rasyonel referans fonksiyonlardan türetilen fonksiyonlara ve bu fonksiyonların nitel özelliklerine yönelik muhakeme yapabilmeleri; doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters",
+              "outcomes": [
+                "MAT.10.4.1. Gerçek sayılarda fonksiyon olma şartları ile gerçek sayılarda tanımlı fonksiyonların nitel özelliklerini matematiksel temsillerle değerlendirebilme",
+                "MAT.10.4.2. Gerçek sayılarda f(x) = x² şeklinde tanımlı karesel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karesel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabil",
+                "MAT.10.4.3. Gerçek sayılarda şeklinde tanımlı karekök referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karekök fonksiyonlarının nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+                "MAT.10.4.4. Gerçek sayılarda f(x) = 1/x (x ≠ 0) şeklinde tanımlı rasyonel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) rasyonel fonksiyonların nitel özelliklerine ilişkin matematiksel muhak",
+                "MAT.10.4.5. Doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters fonksiyonlarına dair çıkarım yapabilme",
+                "MAT.10.4.6. Doğrusal, karesel, karekök, rasyonel referans fonksiyonlar ve bunlardan türetilen fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problemleri çözebilme",
+                "MAT.10.4.3 ve MAT.10.4.4"
+              ],
+              "concepts": [
+                "artanlık-azalanlık",
+                "bire birlik",
+                "fonksiyon",
+                "fonksiyonun işareti",
+                "fonksiyonun sıfırı",
+                "karekök fonksiyonu",
+                "karesel fonksiyon",
+                "kök",
+                "maksimum-minimum değer",
+                "maksimum-minimum nokta",
+                "örtenlik",
+                "parabol"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/250"
+            },
+            {
+              "id": 251,
+              "title": "5. Tema: Sayma, Algoritma Ve Bilişim",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin saymayı gerektiren durumlarda problem çözme becerisini uygulayabilmeleri, algoritmik bir dille cebirsel ve fonksiyonel işlemleri yapılandırabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.5.1. Sayma stratejileri kullanarak problem çözebilme",
+                "MAT.10.5.2. Cebirsel ve fonksiyonel işlemleri algoritmik bir dille yapılandırabilme"
+              ],
+              "concepts": [
+                "algoritma",
+                "faktöriyel",
+                "sayma",
+                "seçme sayısı",
+                "sıralama sayısı"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/251"
+            },
+            {
+              "id": 263,
+              "title": "6. Tema: Analitik İnceleme",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin dik koordinat sisteminde iki nokta arasındaki uzaklıkla ve bir doğru parçasını belli oranda bölen bir noktanın koordinatlarıyla ilgili çıkarım yapabilmeleri, dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.6.1. Dik koordinat sisteminde iki nokta arasındaki uzaklık ve bir doğru parçasını belli oranda bölen noktanın koordinatlarıyla ilgili çıkarım yapabilme",
+                "MAT.10.6.2. Dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilme"
+              ],
+              "concepts": [
+                "çakışma",
+                "dik koordinat sistemi",
+                "doğru",
+                "eğim",
+                "eğim açısı",
+                "iki nokta arasındaki uzaklık",
+                "kesişme",
+                "paralellik"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/263"
+            },
+            {
+              "id": 274,
+              "title": "7. Tema: Veriden Olasılığa",
+              "url": "matematik-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada öğrencilerin olayların olasılığını koşullu olasılık ile belirleyebilmeleri ve Bayes teoreminin kullanıldığı gerçek yaşam problemlerini inceleyebilmeleri amaçlanmaktadır.",
+              "outcomes": [
+                "MAT.10.7.1. Koşullu olasılık ile çıkarım yapabilme",
+                "MAT.10.7.2. Bir olayın gerçekleşmesinin diğer bir olayın meydana gelmesine bağlı olduğu durumların olasılığını mevcut bilgiye/veriye dayalı tahmin edebilme"
+              ],
+              "concepts": [
+                "bağımlı olay",
+                "bağımsız olay",
+                "Bayes teoremi",
+                "koşullu olasılık"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/matematik-dersi/unite/274"
+            }
+          ]
+        },
+        {
+          "dersId": 29,
+          "dersAdi": "Müzik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 589,
+              "title": "1. Tema: Müzik Dili",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/589"
+            },
+            {
+              "id": 590,
+              "title": "2. Tema: Müzik Kültürü",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/590"
+            },
+            {
+              "id": 591,
+              "title": "3. Tema: Müziksel Tasarım",
+              "url": "muzik-dersi",
+              "duzeyId": null,
+              "summary": "",
+              "outcomes": [],
+              "concepts": [],
+              "sourceUrl": "https://tymm.meb.gov.tr/muzik-dersi/unite/591"
+            }
+          ]
+        },
+        {
+          "dersId": 24,
+          "dersAdi": "Tarih Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 36,
+              "title": "1. Ünite : Türkistan’dan Türkiye’ye (1040-1299)",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin Türklerin Türkistan’dan Türkiye’ye geçişleri sürecinde yaşanan gelişmeler ve önemli askerî mücadeleler, Türk devlet ve ordu teşkilatında meydana gelen değişim ve süreklilik, Türklerin sosyal yaşamları ve ekonomik faaliyetleri, Anadolu’nun Türkleşmesi ve İslamlaşması, Türk-İslam medeniyetinin bilim, kültür, eğitim ve sanat alanlarında ortaya çıkardığı etkilerle ilgili gerekli bilgi, beceri ve d",
+              "outcomes": [
+                "TAR.10.1.1. Türkistan’dan Türkiye’ye uzanan süreçte 1040-1299 yılları arasında meydana gelen önemli askerî mücadelelerin Türk tarihinin seyrine etkilerini karşılaştırabilme",
+                "TAR.10.1.2. Türkistan’dan Türkiye’ye uzanan süreçte Türklerde devlet ve ordu teşkilatında meydana gelen değişim ve sürekliliği yorumlayabilme",
+                "TAR.10.1.3. Türkistan’dan Türkiye’ye uzanan süreçte Türklerin sosyoekonomik faaliyetleri ile yerleşme ve şehirleşme anlayışları arasındaki ilişkiyi sorgulayabilme",
+                "TAR.10.1.4. Türkistan’dan Türkiye’ye uzanan süreçte Türk-İslam medeniyetinde bilim, kültür, eğitim ve sanat alanlarında meydana gelen gelişmeleri Anadolu’nun Türkleşme ve İslamlaşma sürecine etkisi açısından değerlendirebilme"
+              ],
+              "concepts": [
+                "Ahilik",
+                "fetih",
+                "fütüvvet",
+                "gaza",
+                "Haçlı",
+                "medrese",
+                "örf",
+                "sultan",
+                "şifahane",
+                "tekke",
+                "Türkiye"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/36"
+            },
+            {
+              "id": 39,
+              "title": "2. Ünite : Beylikten Devlete Osmanlı (1299-1453)",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin Osmanlı Devleti’nin kuruluşundan İstanbul’un Fethi’ne kadar geçen süreçte meydana gelen önemli gelişmeler ve devletin kuruluşuna dair farklı görüşler, Anadolu ve Rumeli’deki siyasi ve askerî mücadeleler, Osmanlı Devleti’nin devletleşme süreci ile ordu, hukuk ve toprak sistemleri arasındaki ilişkiler, fethettiği topraklarda kalıcı",
+              "outcomes": [
+                "TAR.10.2.1. Osmanlı Devleti’nin kuruluşuna dair farklı görüşleri tartışabilme",
+                "TAR.10.2.2. 1299-1453 yılları arasında Osmanlı Devleti’nin Anadolu ve Rumeli’de gerçekleştirdiği siyasi ve askerî mücadeleleri yorumlayabilme",
+                "TAR.10.2.3. Osmanlı Devleti’nin ordu, hukuk ve toprak sistemi ile devletleşme süreci arasındaki ilişkiyi çözümleyebilme",
+                "TAR.10.2.4. Osmanlı Devleti’nin fethettiği topraklarda kalıcı olabilmek için izlediği politikaları sorgulayabilme",
+                "TAR.10.2.5. Osmanlı Devleti’nin ilim ve irfan geleneğinin oluşmasında şehir, kurum ve şahsiyetlerin etkilerine dair fikirler üretebilme"
+              ],
+              "concepts": [
+                "devşirme sistemi",
+                "irfan",
+                "iskân",
+                "istimalet",
+                "kapıkulu",
+                "Rumeli Türklüğü",
+                "tımar",
+                "vakıf"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/39"
+            },
+            {
+              "id": 48,
+              "title": "3. Ünite : Cihan Devleti Osmanlı (1453-1683)",
+              "url": "tarih-dersi",
+              "duzeyId": null,
+              "summary": "Bu ünitede öğrencilerin 1453-1683 yılları arasındaki siyasi ve askerî mücadeleler, Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim, Avrupa’nın sömürgeci politikalarının etkileri, Osmanlı Devleti’nde gerçekleşen önemli isyanların neden ve sonuçları ile bilim, kültür, eğitim ve sanat alanlarındaki gelişmelerle ilgili gerekli bilgi, beceri ve değerleri kazanmaları amaçlanmaktadır.",
+              "outcomes": [
+                "TAR.10.3.1. 1453-1683 yılları arasındaki siyasi ve askerî mücadelelerin Osmanlı Devleti’nin cihan devleti hâline gelmesindeki rolüne ilişkin özgün fikirler üretebilme",
+                "TAR.10.3.2. 1453-1683 yılları arasında Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim ve sürekliliğe ilişkin kaynakları yorumlayabilme",
+                "TAR.10.3.3. Avrupalıların sömürgeci politikalarının etkilerini tarihsel bağlamı içerisinde değerlendirebilme",
+                "TAR.10.3.4. 1453-1683 yılları arasında Osmanlı Devleti’nde gerçekleşen önemli isyanların neden ve sonuçlarını müzakere edebilme",
+                "TAR.10.3.5. 1453-1683 yılları arasında Osmanlı Devleti’nde bilim, kültür, eğitim ve sanat alanlarında ortaya çıkan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+              ],
+              "concepts": [
+                "Celâli",
+                "cihanşümul",
+                "ıslahat",
+                "isyan",
+                "koloni",
+                "rasathane",
+                "sömürgecilik",
+                "vezir"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/tarih-dersi/unite/48"
+            }
+          ]
+        },
+        {
+          "dersId": 17,
+          "dersAdi": "Türk Dili Ve Edebiyatı Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 242,
+              "title": "1. Tema: Sözün Ezgisi",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada Türk dili ve edebiyatının sözlü kültür ürünlerinden hareketle dilin zenginliği ve ahengi vurgulanmak istenmektedir. Türk kültürünün farklı yönlerini yansıtan bir yelpaze içerisinde sözün müziğe yaslanan yönünün ortaya çıktığı örneklerle sözlü geleneği keşfetmek, kültürel zenginliği anlamak ve değerlendirmek amaçlanmaktadır.",
+              "outcomes": [],
+              "concepts": [
+                "ahenk",
+                "anonim",
+                "ezgi",
+                "gelenek",
+                "kurmaca",
+                "masal anlatıcısı",
+                "masalın bölümleri",
+                "olağanüstülük",
+                "ritim",
+                "sözlü kültür",
+                "varyant",
+                "yapı unsurları (olay"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/242"
+            },
+            {
+              "id": 247,
+              "title": "2. Tema: Kelimelerin Ritmi",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "“Kelimelerin Ritmi” temasında ele alınan edebî türlerden ilki şiirdir. Bu türün Türk dili ve edebiyatındaki gelişiminde, şiir anlayışlarındaki estetik değişimin ritim bağlamındaki yansımalarında kelimelerin uyumu, ahenk ögeleri, söz varlığı vb. unsurların etkisinin belirlenmesi önem arz etmektedir. Bu amaçla tema çerçevesinde tahlil edilen edebî metinlerin estetik yönünün ahenk özelinde değerlendirilmesi amaçlanmakta",
+              "outcomes": [],
+              "concepts": [
+                "açık ve örtük ileti",
+                "ahenk unsurları",
+                "aruz",
+                "beyit",
+                "gerçeklik",
+                "imge",
+                "kafiye",
+                "ölçü",
+                "ritim",
+                "sembol (simge)"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/247"
+            },
+            {
+              "id": 256,
+              "title": "3. Tema: Dünden Bugüne",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada Türk dili ve edebiyatında dünden bugüne meydana gelen değişim ve dönüşümün incelenen edebî metinler aracılığıyla gösterilmesi amaçlanmaktadır. Bu doğrultuda, edebî metinlerin tarihî süreçte içerik, yapı, üslup vb. konularda nasıl bir değişime uğradığı ve nasıl farklılaştığı ele alınmaktadır.",
+              "outcomes": [],
+              "concepts": [
+                "anlatım biçimleri",
+                "destan",
+                "didaktik üslup",
+                "doğal destan",
+                "fabl",
+                "halk hikâyesi",
+                "kurmaca",
+                "mesnevi",
+                "motif",
+                "olağanüstülük",
+                "sözlü gelenek",
+                "yapma destan"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/256"
+            },
+            {
+              "id": 261,
+              "title": "4. Tema: Nesillerin Mirası",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null,
+              "summary": "Bu temada edebiyatın sosyolojik değişimlere ve bu değişimlerle çağlar boyu kazanılan kültürel birikimin ortaya çıkmasına zemin hazırlaması üzerinde durulmakta ve Türk dili ve edebiyatı tarihinde din, sosyoloji, felsefe, dil ve kültür alanlarında yaşanan değişimlerin edebî türlere yansıması ele alınmaktadır. Öğrencilere nesilden nesile aktarılarak bugüne miras kalan edebî birikimimizle ilgili farkındalık kazandırılmas",
+              "outcomes": [],
+              "concepts": [
+                "açık ve örtük ileti",
+                "değişim",
+                "dönem",
+                "hikâye",
+                "kurmaca",
+                "millî bilinç",
+                "millî edebiyat",
+                "olağanüstülük",
+                "roman",
+                "sözlü kültür",
+                "şiir",
+                "yaşantı"
+              ],
+              "sourceUrl": "https://tymm.meb.gov.tr/turk-dili-ve-edebiyati-dersi/unite/261"
+            }
+          ]
+        }
+      ]
+    },
+    "11. Sınıf": {
+      "sinifId": 13,
+      "dersler": [
+        {
+          "dersId": 30,
+          "dersAdi": "Beden Eğitimi ve Spor Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 607,
+              "title": "1. Tema: Zindelik Ve Fiziksel Aktivite",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 608,
+              "title": "2. Tema: Spor Eğitimi",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 609,
+              "title": "3. Tema: Spor Kültürü",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 21,
+          "dersAdi": "Biyoloji Dersi",
+          "unitCount": 2,
+          "uniteler": [
+            {
+              "id": 13,
+              "title": "1. Tema: Tepki",
+              "url": "biyoloji-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 16,
+              "title": "2. Tema: Homeostazi",
+              "url": "biyoloji-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 22,
+          "dersAdi": "Coğrafya Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 107,
+              "title": "1. Ünite: Coğrafyanın Doğası",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 110,
+              "title": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 114,
+              "title": "3. Ünite: Doğal Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 123,
+              "title": "4. Ünite: Beşerî Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 253,
+              "title": "5. Ünite: Ekonomik Faaliyetler Ve Etkileri",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 255,
+              "title": "6. Ünite: Afetler Ve Sürdürülebilir Çevre",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 257,
+              "title": "7. Ünite: Bölgeler, Ülkeler Ve Küresel Bağlantılar",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 23,
+          "dersAdi": "Felsefe Dersi",
+          "unitCount": 6,
+          "uniteler": [
+            {
+              "id": 66,
+              "title": "1. Ünite: Çevre Sorunları Ve Felsefe",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 69,
+              "title": "2. Ünite: Teknoloji Ve Hayat",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 77,
+              "title": "3. Ünite: Akıl Ve İnanç",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 85,
+              "title": "4. Ünite: Edebiyat Ve Felsefe",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 93,
+              "title": "5. Ünite: Hayatın Anlamı",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 103,
+              "title": "6. Ünite: Hukuk Ve Felsefe",
+              "url": "felsefe-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 19,
+          "dersAdi": "Fizik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 243,
+              "title": "1. Ünite: Kuvvet Ve Hareket",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 248,
+              "title": "2. Ünite: Elektrik Ve Manyetizma",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 259,
+              "title": "3. Ünite: Optik",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 28,
+          "dersAdi": "Görsel Sanatlar Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 575,
+              "title": "1. Tema: Sanata Bakış",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 576,
+              "title": "2. Tema : Çizgiden Boyuta",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 577,
+              "title": "3. Tema: Zamanın İzinde Sanat",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 578,
+              "title": "4. Tema: Sanat Ve Teknoloji Evreni",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 39,
+          "dersAdi": "İngilizce Dersi (9-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 549,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 550,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 551,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 552,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 553,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 554,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 555,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 556,
+              "title": "Regular Upper Secondary-Year 11-Level: B1.3 Theme 8: Lıfe In The Unıverse & Future",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 27,
+          "dersAdi": "İngilizce Dersi (Hazırlık-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 517,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 518,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 519,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 520,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 521,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 522,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 523,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 524,
+              "title": "Upper Secondary-Year 11 (After Prep)-Level: B2.3 - Theme 8: Lıfe In The Unıverse & The Future",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 20,
+          "dersAdi": "Kimya Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 161,
+              "title": "1. Tema: Etkileşim",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 162,
+              "title": "2. Tema: Çeşitlilik",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 163,
+              "title": "3. Tema: Sürdürülebilirlik",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 18,
+          "dersAdi": "Matematik Dersi",
+          "unitCount": 5,
+          "uniteler": [
+            {
+              "id": 298,
+              "title": "1. Tema: İstatistiksel Araştırma Süreci",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 297,
+              "title": "2. Tema: Geometrik Şekiller",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 281,
+              "title": "3. Tema: Nicelikler Ve Değişimler (1)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 295,
+              "title": "3. Tema: Nicelikler Ve Değişimler (2)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 296,
+              "title": "3. Tema: Nicelikler Ve Değişimler (3)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 111,
+          "dersAdi": "Matematik Uygulamaları Dersi",
+          "unitCount": 5,
+          "uniteler": [
+            {
+              "id": 1630,
+              "title": "1. Tema: Strateji Ve Zekâ Oyunlarının Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 28
+            },
+            {
+              "id": 1631,
+              "title": "2. Tema: Bilişimin Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 28
+            },
+            {
+              "id": 1632,
+              "title": "3. Tema: Uzayın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 28
+            },
+            {
+              "id": 1634,
+              "title": "4. Tema: Finansın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 28
+            },
+            {
+              "id": 1635,
+              "title": "5. Tema: Sanatın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 28
+            }
+          ]
+        },
+        {
+          "dersId": 29,
+          "dersAdi": "Müzik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 592,
+              "title": "1. Tema: Müzik Dili",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 593,
+              "title": "2. Tema: Müzik Kültürü",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 594,
+              "title": "3. Tema: Müziksel Tasarım",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 24,
+          "dersAdi": "Tarih Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 68,
+              "title": "1. Ünite : Değişen Dünyada Osmanlı Devleti (1683-1789)",
+              "url": "tarih-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 72,
+              "title": "2. Ünite : Dönüşüm Sürecinde Osmanlı (1789-1908)",
+              "url": "tarih-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 80,
+              "title": "3. Ünite : Savaşlar Sarmalında Osmanlı (1908- 1918)",
+              "url": "tarih-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 112,
+          "dersAdi": "Temel Matematik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 1645,
+              "title": "1. Tema: Nicelikler Ve Değişimler",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 1655,
+              "title": "2. Tema: Geometrik Şekiller",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 1659,
+              "title": "3. Tema: İstatistiksel Araştırma Süreci",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 17,
+          "dersAdi": "Türk Dili Ve Edebiyatı Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 267,
+              "title": "1. Tema: Bir Diyeceğim Var!",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 276,
+              "title": "2. Tema: Kültür Yolculuğu",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 322,
+              "title": "3. Tema: Yaşamın İzinde",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 332,
+              "title": "4. Tema: Hayatın Aynası",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            }
+          ]
+        }
+      ]
+    },
+    "12. Sınıf": {
+      "sinifId": 14,
+      "dersler": [
+        {
+          "dersId": 30,
+          "dersAdi": "Beden Eğitimi ve Spor Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 610,
+              "title": "1. Tema: Zindelik Ve Fiziksel Aktivite",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 611,
+              "title": "2. Tema: Spor Eğitimi",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 612,
+              "title": "3. Tema: Spor Kültürü",
+              "url": "beden-egitimi-ve-spor-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 21,
+          "dersAdi": "Biyoloji Dersi",
+          "unitCount": 2,
+          "uniteler": [
+            {
+              "id": 19,
+              "title": "1. Tema: Üreme",
+              "url": "biyoloji-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 22,
+              "title": "2. Tema: Gen",
+              "url": "biyoloji-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 22,
+          "dersAdi": "Coğrafya Dersi",
+          "unitCount": 7,
+          "uniteler": [
+            {
+              "id": 258,
+              "title": "1. Ünite: Coğrafyanın Doğası",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 262,
+              "title": "2. Ünite: Mekânsal Bilgi Teknolojileri",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 272,
+              "title": "3. Ünite: Doğal Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 277,
+              "title": "4. Ünite: Beşerî Sistemler Ve Süreçler",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 280,
+              "title": "5. Ünite: Ekonomik Faaliyetler Ve Etkileri",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 283,
+              "title": "6. Ünite: Afetler Ve Sürdürülebilir Çevre",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 285,
+              "title": "7. Ünite: Bölgeler, Ülkeler Ve Küresel Bağlantılar",
+              "url": "cografya-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 19,
+          "dersAdi": "Fizik Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 266,
+              "title": "1. Ünite: Kuvvet Ve Hareket",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 268,
+              "title": "2. Ünite: Enerji",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 273,
+              "title": "3. Ünite: Dalgalar",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 279,
+              "title": "4. Ünite: Madde Ve Doğası",
+              "url": "fizik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 28,
+          "dersAdi": "Görsel Sanatlar Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 579,
+              "title": "1. Tema: Sanata Bakış",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 580,
+              "title": "2. Tema: Çizgiden Boyuta",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 581,
+              "title": "3. Tema: Zamanın İzinde Sanat",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 582,
+              "title": "4. Tema: Sanat Ve Teknoloji",
+              "url": "gorsel-sanatlar-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 39,
+          "dersAdi": "İngilizce Dersi (9-12)",
+          "unitCount": 6,
+          "uniteler": [
+            {
+              "id": 557,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 1: School Lıfe, Classroom Lıfe & Educatıon",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 558,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 2: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 559,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 3: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 560,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 4: Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 561,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 5: Lıfe In The Cultural And Natural World",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            },
+            {
+              "id": 562,
+              "title": "Regular Upper Secondary-Year 12-Level: B1.4 Theme 6: Lıfe In The Unıverse & Future",
+              "url": "ingilizce-dersi-9-12",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 27,
+          "dersAdi": "İngilizce Dersi (Hazırlık-12)",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 525,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 1: School Lıfe & Educatıon",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 526,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 2: Classroom Lıfe & Learnıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 527,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 3: Personal Lıfe & Well-Beıng",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 528,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 4: Famıly Lıfe & Home",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 529,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 5: Lıfe In The Neıghbourhood, Cıty & Socıal Lıfe",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 530,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 6: Lıfe In The World & Culture",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 531,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 7: Lıfe In Nature & Global Problems",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            },
+            {
+              "id": 532,
+              "title": "Upper Secondary-Year 12 (After Prep)-Level: B2.4 - Theme 8: Lıfe In The Unıverse & The Future",
+              "url": "ingilizce-dersi-hazirlik-12",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 20,
+          "dersAdi": "Kimya Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 167,
+              "title": "1. Tema: Etkileşim",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 168,
+              "title": "2. Tema: Çeşitlilik",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 169,
+              "title": "3. Tema: Sürdürülebilirlik",
+              "url": "kimya-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 18,
+          "dersAdi": "Matematik Dersi",
+          "unitCount": 8,
+          "uniteler": [
+            {
+              "id": 305,
+              "title": "1. Tema: Nicelikler Ve Değişimler (1)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 306,
+              "title": "1. Tema: Nicelikler Ve Değişimler (2)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 325,
+              "title": "2. Tema: Geometrik Şekiller",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 329,
+              "title": "3. Tema: Geometrik Cisimler",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 307,
+              "title": "4. Tema: Değişimin Matematiği (1)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 318,
+              "title": "4. Tema: Değişimin Matematiği (2)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 321,
+              "title": "4. Tema: Değişimin Matematiği (3)",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 333,
+              "title": "5. Tema: Hazır Veriler Üzerinde Çalışma",
+              "url": "matematik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 111,
+          "dersAdi": "Matematik Uygulamaları Dersi",
+          "unitCount": 5,
+          "uniteler": [
+            {
+              "id": 1636,
+              "title": "1. Tema: Sağlıklı Yaşamın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 29
+            },
+            {
+              "id": 1639,
+              "title": "2. Tema: Bilişimin Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 29
+            },
+            {
+              "id": 1641,
+              "title": "3. Tema: Rota Belirlemenin Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 29
+            },
+            {
+              "id": 1642,
+              "title": "4. Tema: Finansın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 29
+            },
+            {
+              "id": 1644,
+              "title": "5. Tema: Sanatın Matematiği",
+              "url": "matematik-uygulamalari-dersi",
+              "duzeyId": 29
+            }
+          ]
+        },
+        {
+          "dersId": 29,
+          "dersAdi": "Müzik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 595,
+              "title": "1. Tema: Müzik Dili",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 596,
+              "title": "2. Tema: Müzik Kültürü",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 597,
+              "title": "3. Tema: Müziksel Tasarım",
+              "url": "muzik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 25,
+          "dersAdi": "T.C. İnkılap Tarihi ve Atatürkçülük Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 9,
+              "title": "1. Ünite : Modern Türk Devletinin Doğuşu",
+              "url": "tc-inkilap-tarihi-ve-ataturkculuk-dersi-2",
+              "duzeyId": null
+            },
+            {
+              "id": 11,
+              "title": "2. Ünite : Türk İnkılabı Ve Atatürkçülük",
+              "url": "tc-inkilap-tarihi-ve-ataturkculuk-dersi-2",
+              "duzeyId": null
+            },
+            {
+              "id": 12,
+              "title": "3. Ünite : II. Dünya Savaşı’ndan Küreselleşme Sürecine Türkiye",
+              "url": "tc-inkilap-tarihi-ve-ataturkculuk-dersi-2",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 112,
+          "dersAdi": "Temel Matematik Dersi",
+          "unitCount": 3,
+          "uniteler": [
+            {
+              "id": 1667,
+              "title": "1. Tema: Nicelikler Ve Değişimler",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 1668,
+              "title": "2. Tema: Geometrik Şekiller",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 1671,
+              "title": "3. Tema: İstatistiksel Araştırma Süreci",
+              "url": "temel-matematik-dersi",
+              "duzeyId": null
+            }
+          ]
+        },
+        {
+          "dersId": 17,
+          "dersAdi": "Türk Dili Ve Edebiyatı Dersi",
+          "unitCount": 4,
+          "uniteler": [
+            {
+              "id": 335,
+              "title": "1. Tema: Benim Yolculuğum",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 340,
+              "title": "2. Tema: Toplumun Ahengi",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 348,
+              "title": "3. Tema: Hayatın Dengesi",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            },
+            {
+              "id": 351,
+              "title": "4. Tema: Hayalimdeki Yarın",
+              "url": "turk-dili-ve-edebiyati-dersi",
+              "duzeyId": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
