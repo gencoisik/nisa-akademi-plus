@@ -121,6 +121,7 @@ def _default_student_state() -> dict[str, Any]:
         "upcomingExams": [],  # [{ id, subject, dateIso, themes, targetScore }]
         "grades": [],  # [{ id, subject, term, exam1, exam2, perf }]
         "aiHistory": [],  # [{ id, ts, subject, question, hasImage, answer, provider }]
+        "messages": [],  # [{ id, from: "veli"|"nisa", text, subject, ts, seenByNisa, seenByVeli }]
         "updatedAt": datetime.now().isoformat(),
     }
 
@@ -581,9 +582,71 @@ def api_save_state() -> Any:
     if not isinstance(new_state, dict):
         return jsonify({"ok": False, "error": "Geçersiz veri"}), 400
     with _LOCK:
+        # Preserve messages written concurrently from /veli so student state save never overwrites parent messages
+        existing = _read_json(STATE_PATH, {})
+        if isinstance(existing, dict) and existing.get("messages") and len(existing.get("messages") or []) >= len(new_state.get("messages") or []):
+            new_state["messages"] = existing.get("messages")
         new_state["updatedAt"] = datetime.now().isoformat()
         _write_json_atomic(STATE_PATH, new_state)
         return jsonify({"ok": True, "updatedAt": new_state["updatedAt"]})
+
+
+@app.route("/api/messages", methods=["GET"])
+def api_get_messages() -> Any:
+    with _LOCK:
+        st = _read_json(STATE_PATH, None)
+        if not isinstance(st, dict):
+            st = _default_student_state()
+        msgs = list(st.get("messages") or [])
+        return jsonify({"ok": True, "messages": msgs[-50:]})
+
+
+@app.route("/api/messages/send", methods=["POST"])
+def api_send_message() -> Any:
+    body = request.get_json(silent=True) or {}
+    sender = "veli" if str(body.get("from") or "").strip().lower() == "veli" else "nisa"
+    text = str(body.get("text") or "").strip()
+    subject = str(body.get("subject") or "").strip()
+    if not text:
+        return jsonify({"ok": False, "error": "Mesaj boş olamaz"}), 400
+    with _LOCK:
+        st = _read_json(STATE_PATH, None)
+        if not isinstance(st, dict):
+            st = _default_student_state()
+        msgs = list(st.get("messages") or [])
+        msg_obj = {
+            "id": f"m_{int(datetime.now().timestamp() * 1000)}",
+            "from": sender,
+            "text": text[:600],
+            "subject": subject[:80],
+            "ts": datetime.now().isoformat(),
+            "seenByNisa": sender == "nisa",
+            "seenByVeli": sender == "veli",
+        }
+        msgs.append(msg_obj)
+        st["messages"] = msgs[-80:]
+        st["updatedAt"] = datetime.now().isoformat()
+        _write_json_atomic(STATE_PATH, st)
+        return jsonify({"ok": True, "message": msg_obj, "messages": st["messages"][-50:]})
+
+
+@app.route("/api/messages/seen", methods=["POST"])
+def api_mark_messages_seen() -> Any:
+    body = request.get_json(silent=True) or {}
+    who = "veli" if str(body.get("who") or "").strip().lower() == "veli" else "nisa"
+    with _LOCK:
+        st = _read_json(STATE_PATH, None)
+        if not isinstance(st, dict):
+            return jsonify({"ok": True, "messages": []})
+        msgs = list(st.get("messages") or [])
+        for m in msgs:
+            if who == "nisa":
+                m["seenByNisa"] = True
+            else:
+                m["seenByVeli"] = True
+        st["messages"] = msgs
+        _write_json_atomic(STATE_PATH, st)
+        return jsonify({"ok": True, "messages": msgs[-50:]})
 
 
 @app.route("/api/plan/generate", methods=["POST"])
