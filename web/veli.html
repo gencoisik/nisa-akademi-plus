@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="modern">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Nisa Veli Takip" />
+  <title>Nisa Akademi+ — Veli Takip Ana Sayfası</title>
+  <link rel="stylesheet" href="/web/styles.css?v=5" />
+  <style>
+    body { padding-bottom: 32px; }
+    .veli-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #312e81 55%, #4f46e5 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.22);
+    }
+    .veli-score-badge {
+      background: rgba(255, 255, 255, 0.14);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-radius: 16px;
+      padding: 12px 18px;
+      text-align: center;
+      min-width: 120px;
+    }
+    .veli-score-badge .big { font-size: 2rem; font-weight: 900; line-height: 1; }
+    .veli-score-badge .sm { font-size: 0.78rem; opacity: 0.88; margin-top: 3px; }
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: 11px;
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      margin-bottom: 7px;
+      font-size: 0.92rem;
+    }
+    .status-row.ok { border-left: 5px solid var(--ok); }
+    .status-row.wait { border-left: 5px solid var(--warn); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-ico">👨‍👧</div>
+        <div>
+          <div class="brand-title">Nisa Akademi+ • Veli Takip</div>
+          <div class="brand-sub" id="veliUpdated">Canlı takip yükleniyor...</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="pill" id="btnVeliRefresh">🔄 Yenile</button>
+        <a class="pill" href="/" style="text-decoration:none;">🎓 Öğrenci Ekranı</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap" id="veliRoot">
+    <div class="card" style="text-align:center;padding:30px;">⏳ Nisa'nın güncel çalışma verileri yükleniyor...</div>
+  </main>
+
+  <script>
+    (() => {
+      const DAYS_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const shortSub = (s) => String(s || '').replace(/\s*Dersi.*$/i, '').trim();
+      const todayIso = () => {
+        const d = new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      };
+
+      async function loadVeli() {
+        try {
+          const [stRes, currRes] = await Promise.all([
+            fetch('/api/state').then((r) => r.json()),
+            fetch('/api/curriculum').then((r) => r.json())
+          ]);
+          const st = stRes?.state || {};
+          const p = st.profile || {};
+          const td = todayIso();
+          const now = new Date();
+          const todayName = DAYS_TR[now.getDay()];
+          const tomorrowName = DAYS_TR[(now.getDay() + 1) % 7];
+          const sched = st.weeklySchedule || {};
+          const todayLessons = sched[todayName] || sched['Pazartesi'] || [];
+          const tomorrowLessons = sched[tomorrowName] || sched['Pazartesi'] || [];
+          const prepMap = st.progress?.dailyPrepDone || {};
+          const reinMap = st.progress?.dailyReinforceDone || {};
+
+          const prepDone = tomorrowLessons.filter((d) => prepMap[`${td}|${d}`]).length;
+          const reinDone = todayLessons.filter((d) => reinMap[`${td}|${d}`]).length;
+          const prepPct = tomorrowLessons.length ? Math.round((prepDone / tomorrowLessons.length) * 100) : 100;
+          const reinPct = todayLessons.length ? Math.round((reinDone / todayLessons.length) * 100) : 100;
+
+          const sessions = st.pomodoro?.sessions || [];
+          const todayMin = sessions.filter((s) => s.date === td).reduce((a, b) => a + Number(b.minutes || 0), 0);
+          const totalMin = Number(st.pomodoro?.totalMinutes || 0);
+          const goalMin = Number(p.dailyGoalMinutes || 90);
+          const pomoPct = Math.min(100, Math.round((todayMin / Math.max(15, goalMin)) * 100));
+
+          const exams = st.examHistory || [];
+          const examAvg = exams.length ? Math.round(exams.slice(0, 5).reduce((s, e) => s + Number(e.score || 0), 0) / Math.min(5, exams.length)) : 0;
+          const totalScore = Math.round(prepPct * 0.30 + reinPct * 0.35 + (exams.length ? examAvg : 50) * 0.20 + pomoPct * 0.15);
+
+          const wrongs = st.wrongQuestions || [];
+          const openWrongs = wrongs.filter((w) => !w.resolved);
+          const grades = st.grades || [];
+          const upcoming = st.upcomingExams || [];
+          const aiHist = st.aiHistory || [];
+          const netUrl = currRes?.networkUrl || location.origin;
+
+          document.getElementById('veliUpdated').textContent =
+            `${p.studentName || 'Nisa'} (${p.grade || '9. Sınıf'}) • Son güncelleme: ${now.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}`;
+
+          document.getElementById('veliRoot').innerHTML = `
+            <section class="veli-hero">
+              <div>
+                <div style="font-size:0.84rem;color:#c7d2fe;font-weight:700;">VELİ CANLI TAKİP ÖZETİ • ${esc(todayName.toUpperCase())}</div>
+                <h1 style="margin:4px 0 6px;font-size:1.55rem;">${esc(p.studentName || 'Nisa')} — ${esc(p.grade || '9. Sınıf')} (${esc(p.schoolType || 'Anadolu Lisesi')})</h1>
+                <div style="font-size:0.9rem;color:#e0e7ff;">
+                  🔥 Çalışma Serisi: <strong>${st.gamification?.streakDays || 1} Gün</strong> •
+                  ⏱️ Bugün: <strong>${todayMin} / ${goalMin} dk</strong> •
+                  Toplam Odak: <strong>${totalMin} dk</strong>
+                </div>
+              </div>
+              <div class="veli-score-badge">
+                <div class="big">${totalScore} / 100</div>
+                <div class="sm">Günlük Başarı Puanı</div>
+              </div>
+            </section>
+
+            <div class="grid-4" style="margin-bottom:14px;">
+              <div class="kpi-card">
+                <div class="kpi-lbl">🌅 Ön Hazırlık (${esc(tomorrowName)})</div>
+                <div class="kpi-val" style="color:#4f46e5;">${prepDone} / ${tomorrowLessons.length}</div>
+                <div class="kpi-sub">%${prepPct} tamamlandı</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-lbl">🌙 Ders Pekiştirme (${esc(todayName)})</div>
+                <div class="kpi-val" style="color:#059669;">${reinDone} / ${todayLessons.length}</div>
+                <div class="kpi-sub">%${reinPct} tamamlandı</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-lbl">📝 Yazılı Provası</div>
+                <div class="kpi-val">${exams.length ? `${examAvg} Puan` : 'Henüz Yok'}</div>
+                <div class="kpi-sub">${exams.length} prova çözüldü</div>
+              </div>
+              <div class="kpi-card">
+                <div class="kpi-lbl">📸 Bekleyen Yanlış Soru</div>
+                <div class="kpi-val" style="color:${openWrongs.length ? 'var(--warn)' : 'var(--ok)'};">${openWrongs.length}</div>
+                <div class="kpi-sub">Toplam ${wrongs.length} kayıtlı</div>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <section class="card prep-panel">
+                <h2 class="prep-panel-head"><span>🌅 Derse Ön Hazırlık Durumu</span><span class="badge brand">${esc(tomorrowName)}</span></h2>
+                ${tomorrowLessons.length ? tomorrowLessons.map((d) => {
+                  const ok = Boolean(prepMap[`${td}|${d}`]);
+                  return `<div class="status-row ${ok ? 'ok' : 'wait'}">
+                    <strong>${esc(shortSub(d))}</strong>
+                    <span class="badge ${ok ? 'ok' : 'warn'}">${ok ? '✅ Hazırlandı' : '⏳ Bekliyor'}</span>
+                  </div>`;
+                }).join('') : '<div style="color:var(--muted);">Ders planlanmamış.</div>'}
+              </section>
+
+              <section class="card reinforce-panel">
+                <h2 class="reinforce-panel-head"><span>🌙 Ders Sonrası Pekiştirme</span><span class="badge ok">${esc(todayName)}</span></h2>
+                ${todayLessons.length ? todayLessons.map((d) => {
+                  const ok = Boolean(reinMap[`${td}|${d}`]);
+                  return `<div class="status-row ${ok ? 'ok' : 'wait'}">
+                    <strong>${esc(shortSub(d))}</strong>
+                    <span class="badge ${ok ? 'ok' : 'warn'}">${ok ? '✅ Pekiştirdi' : '⏳ Bekliyor'}</span>
+                  </div>`;
+                }).join('') : '<div style="color:var(--muted);">Ders planlanmamış.</div>'}
+              </section>
+            </div>
+
+            <div class="grid-2">
+              <section class="card">
+                <h3 class="card-title"><span>📝 Yazılı Antrenmanları &amp; Yaklaşan Sınavlar</span></h3>
+                ${upcoming.length ? `<div style="margin-bottom:10px;"><strong>📆 Yaklaşan Yazılılar:</strong> ${upcoming.map((u) => `<span class="badge warn">${esc(shortSub(u.subject))}: ${esc(u.dateIso)}</span>`).join(' ')}</div>` : ''}
+                ${exams.length ? exams.slice(0, 6).map((e) => `
+                  <div class="status-row ${e.score >= 80 ? 'ok' : 'wait'}">
+                    <div><strong>${esc(shortSub(e.subject))}</strong> <span style="font-size:0.82rem;color:var(--muted);">(${esc(e.date)})</span>${e.weakThemes?.length ? `<div style="font-size:0.78rem;color:var(--warn);">Eksik: ${esc(e.weakThemes.join(', '))}</div>` : ''}</div>
+                    <span class="badge ${e.score >= 80 ? 'ok' : 'warn'}">${e.score} / 100</span>
+                  </div>
+                `).join('') : '<div style="color:var(--muted);font-size:0.9rem;">Henüz yazılı provası çözülmedi.</div>'}
+              </section>
+
+              <section class="card">
+                <h3 class="card-title"><span>📊 Okul Notları &amp; Son Sorular</span></h3>
+                ${grades.length ? grades.map((g) => {
+                  const vals = [g.exam1, g.exam2, g.perf].filter((v) => v !== '' && v !== null && v !== undefined).map(Number);
+                  const av = vals.length ? (vals.reduce((a, b) => a + b, 0) / vals.length).toFixed(1) : '—';
+                  return `<div class="status-row ok"><strong>${esc(shortSub(g.subject))}</strong><span>1.Yz: ${g.exam1 || '-'} • 2.Yz: ${g.exam2 || '-'} • <strong>Ort: ${av}</strong></span></div>`;
+                }).join('') : '<div style="color:var(--muted);font-size:0.88rem;margin-bottom:10px;">Henüz okul notu girilmedi.</div>'}
+                ${aiHist.length ? `<div style="margin-top:10px;"><strong style="font-size:0.88rem;">🤖 Son Çözdürdüğü Sorular:</strong>${aiHist.slice(0, 3).map((h) => `<div style="font-size:0.84rem;color:var(--muted);margin-top:4px;">• <strong>${esc(shortSub(h.subject))}:</strong> ${esc((h.question || 'Fotoğraflı soru').slice(0, 75))}</div>`).join('')}</div>` : ''}
+              </section>
+            </div>
+
+            <section class="card" style="background:var(--card-alt);">
+              <div style="font-size:0.88rem;color:var(--muted);">
+                📱 <strong>Sizin Telefonunuzdan Canlı Takip Adresi (Aynı Wi-Fi):</strong> <code>${esc(netUrl)}/veli</code> &nbsp;|&nbsp;
+                🎓 <strong>Nisa'nın Tableti / Telefonu:</strong> <code>${esc(netUrl)}</code>
+              </div>
+            </section>
+          `;
+        } catch (err) {
+          document.getElementById('veliRoot').innerHTML = `<div class="card">⚠️ Sunucuya bağlanılamadı: ${esc(err.message)}</div>`;
+        }
+      }
+
+      document.getElementById('btnVeliRefresh')?.addEventListener('click', loadVeli);
+      loadVeli();
+      setInterval(loadVeli, 30000);
+    })();
+  </script>
+</body>
+</html>

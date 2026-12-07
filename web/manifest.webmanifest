@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "Nisa Akademi+",
+  "short_name": "Nisa Akademi+",
+  "description": "9–12. Sınıf MEB Türkiye Yüzyılı Maarif Modeli Kişisel Eğitim ve Yapay Zeka Çalışma Platformu",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "icons": []
+}

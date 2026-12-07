@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="modern">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Nisa Akademi+" />
+  <meta name="theme-color" content="#6366f1" />
+  <title>Nisa Akademi+ — 9–12. Sınıf MEB Maarif Eğitim Platformu</title>
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/web/styles.css?v=5" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-ico">🎓</div>
+        <div>
+          <div class="brand-title" id="topTitle">Nisa Akademi+</div>
+          <div class="brand-sub" id="topSub">9. Sınıf • Anadolu Lisesi</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <select id="selGrade" class="pill" title="Sınıf seç (MEB'den otomatik güncellenir)">
+          <option value="9. Sınıf">9. Sınıf</option>
+          <option value="10. Sınıf">10. Sınıf</option>
+          <option value="11. Sınıf">11. Sınıf</option>
+          <option value="12. Sınıf">12. Sınıf</option>
+        </select>
+        <span class="pill xp" id="pillXp">🏆 Puan: —</span>
+        <button type="button" class="pill" id="btnTheme" title="Tema: Modern / Koyu / Akademik">🎨 Modern</button>
+        <button type="button" class="pill" id="btnFont" title="Yazı boyutunu büyüt">🔤 A+</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="desktop-nav" id="desktopNav">
+    <button type="button" class="nav-tab active" data-tab="today">🏠 Bugün</button>
+    <button type="button" class="nav-tab" data-tab="exam">📝 Yazılı</button>
+    <button type="button" class="nav-tab" data-tab="plan">📅 Planım</button>
+    <button type="button" class="nav-tab" data-tab="curriculum">📚 Dersler &amp; Kart</button>
+    <button type="button" class="nav-tab" data-tab="qa">📸 Soru / Çözüm</button>
+    <button type="button" class="nav-tab" data-tab="parent">👨‍👧 Veli &amp; iPad</button>
+  </nav>
+
+  <main class="main-wrap" id="appRoot">
+    <div class="card" style="text-align:center;padding:32px;">⏳ Nisa Akademi+ yükleniyor...</div>
+  </main>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button type="button" class="bnav-btn active" data-tab="today"><span class="ico">🏠</span><span>Bugün</span></button>
+    <button type="button" class="bnav-btn" data-tab="exam"><span class="ico">📝</span><span>Yazılı</span></button>
+    <button type="button" class="bnav-btn" data-tab="plan"><span class="ico">📅</span><span>Planım</span></button>
+    <button type="button" class="bnav-btn" data-tab="curriculum"><span class="ico">📚</span><span>Dersler</span></button>
+    <button type="button" class="bnav-btn" data-tab="qa"><span class="ico">📸</span><span>Soru/Çözüm</span></button>
+    <button type="button" class="bnav-btn" data-tab="parent"><span class="ico">👨‍👧</span><span>Veli</span></button>
+  </nav>
+
+  <div class="toast hidden" id="toastEl"></div>
+
+  <script src="/web/app.js?v=6"></script>
+</body>
+</html>
