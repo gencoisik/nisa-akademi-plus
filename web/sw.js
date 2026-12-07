@@ -1,8 +1,8 @@
-const CACHE_NAME = 'nisa-akademi-plus-v7';
+const CACHE_NAME = 'nisa-akademi-plus-v8';
 const ASSETS = [
   '/',
-  '/web/styles.css?v=5',
-  '/web/app.js?v=6',
+  '/web/styles.css?v=8',
+  '/web/app.js?v=8',
   '/manifest.webmanifest'
 ];
 

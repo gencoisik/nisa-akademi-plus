@@ -47,7 +47,11 @@
     simA: 2,
     simB: -4,
     simV0: 0,
-    simAcc: 4
+    simAcc: 4,
+    // Baba <-> Nisa live messages
+    messages: [],
+    msgPopupOpen: false,
+    lastPoppedMsgId: ''
   };
 
   function esc(s) {
@@ -1904,6 +1908,156 @@
     updateHeaderBadges();
     render();
     syncPendingWhenOnline();
+    initMessagingLoop();
+  }
+
+  function formatMsgTime(ts) {
+    try {
+      return new Date(ts).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+    } catch {
+      return '';
+    }
+  }
+
+  function updateMsgButtonBadge() {
+    const btn = document.getElementById('btnOpenMsgs');
+    if (!btn) return;
+    const unread = (app.messages || []).filter((m) => m.from === 'veli' && !m.seenByNisa).length;
+    btn.textContent = unread > 0 ? `💌 Mesaj (${unread})` : '💬 Mesaj';
+    btn.classList.toggle('has-unread', unread > 0);
+  }
+
+  function renderMsgPopup(highlightLatest = false) {
+    const host = document.getElementById('msgPopupHost');
+    if (!host) return;
+    if (!app.msgPopupOpen) {
+      host.innerHTML = '';
+      return;
+    }
+    const msgs = app.messages || [];
+    const latestFromDad = [...msgs].reverse().find((m) => m.from === 'veli');
+    host.innerHTML = `
+      <div class="msg-popup-backdrop" id="msgPopupBackdrop">
+        <div class="msg-popup-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <h3 style="margin:0;font-size:1.18rem;color:var(--brand);">${highlightLatest ? '💌 Babandan Yeni Mesaj Var!' : '💬 Babanla Mesajlaşma'}</h3>
+            <button type="button" class="btn sm" id="btnCloseMsgPopup">✕ Kapat</button>
+          </div>
+          ${highlightLatest && latestFromDad ? `
+            <div style="background:linear-gradient(135deg,rgba(99,102,241,0.16),rgba(236,72,153,0.12));border:2px solid var(--brand);border-radius:14px;padding:13px;margin-bottom:10px;font-size:1.04rem;font-weight:700;">
+              "${esc(latestFromDad.text)}"
+              <div class="msg-meta">👨‍👧 Babandan • ${esc(formatMsgTime(latestFromDad.ts))}</div>
+            </div>
+          ` : ''}
+          <div class="msg-thread" id="nisaMsgThread">
+            ${msgs.length ? msgs.slice(-15).map((m) => `
+              <div class="msg-bubble ${m.from === 'veli' ? 'from-veli' : 'from-nisa'}">
+                <div>${esc(m.text)}</div>
+                <div class="msg-meta">${m.from === 'veli' ? '👨‍👧 Babandan' : '👧 Nisa'} • ${esc(formatMsgTime(m.ts))}</div>
+              </div>
+            `).join('') : '<div style="text-align:center;color:var(--muted);padding:16px;">Henüz mesaj yok. Babana buradan mesaj yazabilirsin!</div>'}
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
+            <button type="button" class="btn sm" data-quick-reply="Tamam baba, hemen bakıyorum 💪">💪 Hemen bakıyorum</button>
+            <button type="button" class="btn sm" data-quick-reply="Şimdi başlıyorum 📚">📚 Şimdi başlıyorum</button>
+            <button type="button" class="btn sm ok" data-quick-reply="Bitirdim bile! ✅">✅ Bitirdim bile!</button>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <input id="inpNisaReply" class="inp" placeholder="Babana cevabını yaz..." />
+            <button type="button" class="btn primary" id="btnSendNisaReply">📨 Gönder</button>
+          </div>
+        </div>
+      </div>
+    `;
+    const th = document.getElementById('nisaMsgThread');
+    if (th) th.scrollTop = th.scrollHeight;
+
+    const closeAndMarkSeen = async () => {
+      app.msgPopupOpen = false;
+      renderMsgPopup(false);
+      try {
+        const res = await apiJson('/api/messages/seen', { method: 'POST', body: JSON.stringify({ who: 'nisa' }) });
+        if (res?.ok) app.messages = res.messages || app.messages;
+      } catch {}
+      updateMsgButtonBadge();
+    };
+    const sendReply = async (text) => {
+      const clean = String(text || '').trim();
+      if (!clean) return;
+      try {
+        const res = await apiJson('/api/messages/send', {
+          method: 'POST',
+          body: JSON.stringify({ from: 'nisa', text: clean })
+        });
+        if (res?.ok) {
+          app.messages = res.messages || app.messages;
+          await apiJson('/api/messages/seen', { method: 'POST', body: JSON.stringify({ who: 'nisa' }) }).catch(() => {});
+          showToast('📨 Cevabın babana gönderildi!');
+          renderMsgPopup(false);
+          updateMsgButtonBadge();
+        }
+      } catch {
+        showToast('⚠️ Mesaj gönderilemedi (internet bağlantını kontrol et)');
+      }
+    };
+
+    document.getElementById('btnCloseMsgPopup')?.addEventListener('click', closeAndMarkSeen);
+    document.getElementById('msgPopupBackdrop')?.addEventListener('click', (ev) => {
+      if (ev.target?.id === 'msgPopupBackdrop') closeAndMarkSeen();
+    });
+    document.getElementById('btnSendNisaReply')?.addEventListener('click', () => {
+      sendReply(document.getElementById('inpNisaReply')?.value || '');
+    });
+    document.getElementById('inpNisaReply')?.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') sendReply(ev.target.value);
+    });
+    host.querySelectorAll('[data-quick-reply]').forEach((b) => {
+      b.addEventListener('click', () => sendReply(b.getAttribute('data-quick-reply')));
+    });
+  }
+
+  async function pollMessages() {
+    try {
+      const res = await apiJson('/api/messages', { timeoutMs: 4000 });
+      if (!res?.ok) return;
+      app.messages = res.messages || [];
+      updateMsgButtonBadge();
+      const unreadFromDad = app.messages.filter((m) => m.from === 'veli' && !m.seenByNisa);
+      if (unreadFromDad.length > 0) {
+        const newest = unreadFromDad[unreadFromDad.length - 1];
+        if (newest.id !== app.lastPoppedMsgId && !app.msgPopupOpen) {
+          app.lastPoppedMsgId = newest.id;
+          app.msgPopupOpen = true;
+          renderMsgPopup(true);
+        }
+      } else if (app.msgPopupOpen) {
+        // Keep open chat live if new reply arrives
+        const th = document.getElementById('nisaMsgThread');
+        if (th) {
+          th.innerHTML = app.messages.slice(-15).map((m) => `
+            <div class="msg-bubble ${m.from === 'veli' ? 'from-veli' : 'from-nisa'}">
+              <div>${esc(m.text)}</div>
+              <div class="msg-meta">${m.from === 'veli' ? '👨‍👧 Babandan' : '👧 Nisa'} • ${esc(formatMsgTime(m.ts))}</div>
+            </div>
+          `).join('');
+          th.scrollTop = th.scrollHeight;
+        }
+      }
+    } catch {}
+  }
+
+  function initMessagingLoop() {
+    document.getElementById('btnOpenMsgs')?.addEventListener('click', async () => {
+      app.msgPopupOpen = true;
+      renderMsgPopup(false);
+      try {
+        const res = await apiJson('/api/messages/seen', { method: 'POST', body: JSON.stringify({ who: 'nisa' }) });
+        if (res?.ok) app.messages = res.messages || app.messages;
+      } catch {}
+      updateMsgButtonBadge();
+    });
+    pollMessages();
+    setInterval(pollMessages, 8000);
   }
 
   init();

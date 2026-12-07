@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#6366f1" />
   <title>Nisa Akademi+ — 9–12. Sınıf MEB Maarif Eğitim Platformu</title>
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="stylesheet" href="/web/styles.css?v=5" />
+  <link rel="stylesheet" href="/web/styles.css?v=8" />
 </head>
 <body>
   <header class="topbar">
@@ -28,6 +28,7 @@
           <option value="11. Sınıf">11. Sınıf</option>
           <option value="12. Sınıf">12. Sınıf</option>
         </select>
+        <button type="button" class="pill" id="btnOpenMsgs" title="Babandan gelen mesajlar">💬 Mesaj</button>
         <span class="pill xp" id="pillXp">🏆 Puan: —</span>
         <button type="button" class="pill" id="btnTheme" title="Tema: Modern / Koyu / Akademik">🎨 Modern</button>
         <button type="button" class="pill" id="btnFont" title="Yazı boyutunu büyüt">🔤 A+</button>
@@ -58,7 +59,8 @@
   </nav>
 
   <div class="toast hidden" id="toastEl"></div>
+  <div id="msgPopupHost"></div>
 
-  <script src="/web/app.js?v=6"></script>
+  <script src="/web/app.js?v=8"></script>
 </body>
 </html>

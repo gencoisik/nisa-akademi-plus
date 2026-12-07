@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Nisa Veli Takip" />
   <title>Nisa Akademi+ — Veli Takip Ana Sayfası</title>
-  <link rel="stylesheet" href="/web/styles.css?v=5" />
+  <link rel="stylesheet" href="/web/styles.css?v=8" />
   <style>
     body { padding-bottom: 32px; }
     .veli-hero {
@@ -68,6 +68,28 @@
   <main class="main-wrap" id="veliRoot">
     <div class="card" style="text-align:center;padding:30px;">⏳ Nisa'nın güncel çalışma verileri yükleniyor...</div>
   </main>
+
+  <section class="main-wrap" style="margin-top:0;padding-top:0;">
+    <div class="card" style="border:2px solid var(--brand);">
+      <h3 class="card-title">
+        <span>💬 Nisa'ya Canlı Mesaj Gönder (Ekranına Popup Olarak Düşer)</span>
+        <span class="badge brand" id="veliMsgStatus">⚡ Canlı</span>
+      </h3>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <button type="button" class="btn sm" data-veli-quick="📐 Matematiğe bugün biraz daha bakmalısın kızım.">📐 Matematiğe biraz daha bak</button>
+        <button type="button" class="btn sm" data-veli-quick="🌅 Yarınki derslere 10 dk ön hazırlık yapmayı unutma!">🌅 Ön hazırlığı unutma</button>
+        <button type="button" class="btn sm ok" data-veli-quick="💪 Harikasın kızım, aynen böyle devam!">💪 Harikasın devam!</button>
+        <button type="button" class="btn sm" data-veli-quick="⏱️ Biraz mola verip dinlen, sonra devam edersin.">⏱️ Mola ver dinlen</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <input id="inpVeliMsg" class="inp" style="flex:1;min-width:220px;" placeholder="Nisa'nın ekranına düşecek mesajı yaz (Örn: Fizik yazılısına biraz daha çalışalım)..." />
+        <button type="button" class="btn primary" id="btnVeliSend">📨 Nisa'ya Gönder</button>
+      </div>
+      <div class="msg-thread" id="veliMsgThread" style="background:var(--card-alt);border-radius:12px;padding:10px;border:1px solid var(--border);">
+        <div style="text-align:center;color:var(--muted);font-size:0.86rem;">Mesajlar yükleniyor...</div>
+      </div>
+    </div>
+  </section>
 
   <script>
     (() => {
@@ -221,9 +243,67 @@
         }
       }
 
-      document.getElementById('btnVeliRefresh')?.addEventListener('click', loadVeli);
+      const fmtTime = (ts) => {
+        try { return new Date(ts).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' }); } catch { return ''; }
+      };
+
+      async function loadVeliMessages() {
+        try {
+          const res = await fetch('/api/messages').then((r) => r.json());
+          const msgs = res?.messages || [];
+          const box = document.getElementById('veliMsgThread');
+          if (!box) return;
+          if (!msgs.length) {
+            box.innerHTML = '<div style="text-align:center;color:var(--muted);font-size:0.88rem;padding:10px;">Henüz mesaj yok. Yukarıdan Nisa\'ya ilk mesajını gönder — ekranına anında popup olarak düşecek!</div>';
+            return;
+          }
+          box.innerHTML = msgs.slice(-18).map((m) => `
+            <div class="msg-bubble ${m.from === 'veli' ? 'from-veli' : 'from-nisa'}">
+              <div>${esc(m.text)}</div>
+              <div class="msg-meta">${m.from === 'veli' ? '👨‍👧 Siz' : '👧 Nisa'} • ${esc(fmtTime(m.ts))}${m.from === 'veli' ? (m.seenByNisa ? ' • ✅ Gördü' : ' • ⏳ İletildi') : ''}</div>
+            </div>
+          `).join('');
+          box.scrollTop = box.scrollHeight;
+        } catch {}
+      }
+
+      async function sendVeliMsg(text) {
+        const clean = String(text || '').trim();
+        if (!clean) return;
+        const inp = document.getElementById('inpVeliMsg');
+        const st = document.getElementById('veliMsgStatus');
+        if (st) st.textContent = '⏳ Gönderiliyor...';
+        try {
+          const res = await fetch('/api/messages/send', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ from: 'veli', text: clean })
+          }).then((r) => r.json());
+          if (res?.ok) {
+            if (inp) inp.value = '';
+            if (st) st.textContent = '✅ Nisa\'nın ekranına gönderildi!';
+            loadVeliMessages();
+          }
+        } catch {
+          if (st) st.textContent = '⚠️ Gönderilemedi';
+        }
+      }
+
+      document.getElementById('btnVeliSend')?.addEventListener('click', () => {
+        sendVeliMsg(document.getElementById('inpVeliMsg')?.value || '');
+      });
+      document.getElementById('inpVeliMsg')?.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Enter') sendVeliMsg(ev.target.value);
+      });
+      document.querySelectorAll('[data-veli-quick]').forEach((b) => {
+        b.addEventListener('click', () => sendVeliMsg(b.getAttribute('data-veli-quick')));
+      });
+
+      document.getElementById('btnVeliRefresh')?.addEventListener('click', () => { loadVeli(); loadVeliMessages(); });
       loadVeli();
+      loadVeliMessages();
       setInterval(loadVeli, 30000);
+      setInterval(loadVeliMessages, 8000);
     })();
   </script>
 </body>
